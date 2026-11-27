@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang='zh-CN'><head><meta charset='UTF-8'>
+<title>期刊每日摘要 · 2026-11-27</title>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<style>body {
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;
+  background:linear-gradient(180deg,#e5f6e8 0%,#f0f7f2 240px,#eef5ef 100%);
+  color:#1b3a1f;
+}
+header {
+  background:linear-gradient(120deg,#14532d,#1f7a3a);
+  color:#fff;
+  padding:16px 24px;
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  box-shadow:0 4px 18px rgba(20,83,45,.25);
+}
+.back-home {
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  padding:8px 14px;
+  margin-top:2px;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:8px;
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:550;
+  white-space:nowrap;
+  transition:background .15s ease;
+}
+.back-home:hover { background:rgba(255,255,255,.28); color:#fff; }
+.header-main { flex:1; min-width:0; }
+header h1 { margin:0 0 6px; font-size:22px; letter-spacing:.02em; }
+header .stats { margin:0; font-size:13px; opacity:.92; line-height:1.45; }
+.hero {
+  max-width:1200px;
+  margin:16px auto 0;
+  padding:0 18px;
+}
+.hero-inner {
+  background:linear-gradient(135deg,rgba(34,197,94,.16),rgba(255,255,255,.85));
+  border:1px solid rgba(22,163,74,.2);
+  border-radius:16px;
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  box-shadow:0 2px 12px rgba(31,122,58,.08);
+}
+.hero img {
+  display:block;
+  width:auto;
+  max-width:320px;
+  height:auto;
+  max-height:140px;
+  border-radius:12px;
+  object-fit:contain;
+  object-position:center;
+  flex-shrink:0;
+  box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+.hero-text-title { font-size:17px; font-weight:650; color:#064e3b; margin-bottom:6px; }
+.hero-text-sub { font-size:13px; color:#166534; line-height:1.55; max-width:720px; }
+.container {
+  display:flex;
+  gap:18px;
+  padding:18px;
+  max-width:1200px;
+  margin:0 auto 32px;
+  align-items:flex-start;
+}
+nav.sidebar {
+  width:220px;
+  flex:none;
+  position:sticky;
+  top:16px;
+  max-height:calc(100vh - 32px);
+  overflow-y:auto;
+  background:#ecfdf3;
+  border:1px solid rgba(22,163,74,.18);
+  border-radius:14px;
+  padding:12px;
+  box-shadow:0 2px 10px rgba(31,122,58,.06);
+}
+.nav-title { font-size:13px; font-weight:650; color:#065f46; margin-bottom:8px; }
+nav.sidebar a {
+  display:block;
+  margin-bottom:4px;
+  padding:7px 10px;
+  border-radius:8px;
+  color:#065f46;
+  text-decoration:none;
+  font-size:13px;
+}
+nav.sidebar a:hover { background:rgba(22,163,74,.12); }
+nav.sidebar a.active {
+  background:#16a34a;
+  color:#ecfdf3;
+  font-weight:650;
+  box-shadow:0 2px 8px rgba(22,163,74,.25);
+}
+main { flex:1; min-width:0; }
+.search-wrap { margin-bottom:14px; }
+input#q {
+  width:100%;
+  padding:10px 14px;
+  border:1px solid #cfe3d3;
+  border-radius:999px;
+  font-size:14px;
+  background:#fff;
+  box-sizing:border-box;
+}
+input#q:focus {
+  outline:none;
+  border-color:#16a34a;
+  box-shadow:0 0 0 3px rgba(22,163,74,.15);
+}
+.journal {
+  background:#fff;
+  border-radius:14px;
+  padding:18px 20px;
+  margin-bottom:18px;
+  border:1px solid rgba(22,163,74,.1);
+  box-shadow:0 2px 12px rgba(31,122,58,.06);
+  scroll-margin-top:18px;
+}
+.journal h2 {
+  margin:0 0 10px;
+  font-size:20px;
+  color:#064e3b;
+  border-bottom:2px solid rgba(22,163,74,.15);
+  padding-bottom:8px;
+}
+.trends {
+  background:#f3fbf4;
+  border-left:4px solid #16a34a;
+  padding:10px 14px;
+  white-space:pre-wrap;
+  line-height:1.55;
+  font-size:13px;
+  color:#166534;
+  border-radius:0 10px 10px 0;
+  margin-bottom:14px;
+}
+.card.article-panel {
+  background:linear-gradient(180deg,#fcfffd,#f7fbf8);
+  border:1px solid #dcefe3;
+  border-radius:12px;
+  padding:14px 16px 16px;
+  margin-bottom:12px;
+  box-shadow:0 1px 6px rgba(31,122,58,.05);
+}
+.card-top {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:10px;
+}
+.journal-badge {
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:999px;
+  background:#14532d;
+  color:#ecfdf3;
+  font-size:12px;
+  font-weight:650;
+  letter-spacing:.02em;
+}
+.card-date { font-size:12px; color:#5d7262; }
+.title { font-weight:650; font-size:17px; line-height:1.4; color:#14291a; margin-bottom:6px; }
+.authors {
+  font-size:12px;
+  color:#4b5563;
+  line-height:1.55;
+  margin-bottom:8px;
+}
+.authors-label {
+  font-weight:650;
+  color:#065f46;
+  margin-right:4px;
+}
+.card { border-top:none; padding:0; }
+.meta {
+  color:#5d7262;
+  font-size:12px;
+  margin:8px 0 10px;
+  line-height:1.5;
+}
+.summary {
+  white-space:pre-wrap;
+  line-height:1.6;
+  font-size:14px;
+  color:#374151;
+  background:#fafdfb;
+  border-radius:10px;
+  padding:12px 14px;
+  border:1px solid #e8f3ea;
+}
+.link-row { margin-top:12px; }
+.link-row a {
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:999px;
+  background:#ecfdf3;
+  border:1px solid #a7d7b5;
+  color:#0b6b32;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:550;
+}
+.link-row a:hover { background:#d1fae5; }
+.scroll-top {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:80;
+  padding:10px 14px;
+  border:none;
+  border-radius:999px;
+  background:#16a34a;
+  color:#fff;
+  font-size:13px;
+  font-weight:650;
+  cursor:pointer;
+  box-shadow:0 4px 16px rgba(22,163,74,.35);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(8px);
+  transition:opacity .2s ease, transform .2s ease, visibility .2s;
+}
+.scroll-top.show {
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+.scroll-top:hover { background:#15803d; }
+.footer {
+  text-align:center;
+  color:#5d7262;
+  padding:8px 18px 28px;
+  font-size:13px;
+}
+@media (max-width:900px) {
+  .container { flex-direction:column; }
+  nav.sidebar { position:static; width:auto; max-height:none; }
+  .hero-inner { flex-direction:column; text-align:center; }
+  .hero img { max-width:100%; width:auto; height:auto; max-height:200px; object-fit:contain; }
+}</style></head><body>
+<header>
+<a class='back-home' href='index.html' title='返回日期目录'>← 目录首页</a>
+<div class='header-main'>
+<h1>期刊自动摘要 · 作物视角</h1>
+<p class='stats'>日期 2026-11-27 · 生成 2026-11-27 08:27 · 新抓取 153 · 缓存跳过 15 · 重复跳过 0 · 页面 49 篇</p>
+</div></header>
+<div class='hero'><div class='hero-inner'>
+<img src='soybean.jpg' alt='大豆' onerror="this.style.display='none'">
+<div>
+<div class='hero-text-title'>面向育种与作物改良的每日文献雷达</div>
+<div class='hero-text-sub'>Nature / Nature Genetics / Nature Plants / Cell / Science · 近 15 天窗口 · 大模型从作物视角筛选与中文总结</div>
+</div></div></div>
+<div class='container'>
+<nav class='sidebar'>
+<div class='nav-title'>期刊导航</div>
+<a class='nav-journal' href='#Nature' data-section='Nature'>Nature（12）</a>
+<a class='nav-journal' href='#Nature_Genetics' data-section='Nature_Genetics'>Nature Genetics（9）</a>
+<a class='nav-journal' href='#Nature_Plants' data-section='Nature_Plants'>Nature Plants（1）</a>
+<a class='nav-journal' href='#Cell' data-section='Cell'>Cell（18）</a>
+<a class='nav-journal' href='#Science' data-section='Science'>Science（9）</a>
+</nav><main>
+<div class='search-wrap'><input id='q' placeholder='搜索标题或总结…' oninput='filterCards()'></div>
+<section class='journal' id='Nature'><h2>Nature</h2>
+<div class='trends'>近期趋势是作物科学加速融合精准基因组工程、泛基因组与单细胞空间组学，从单基因改良转向解析调控变异、细胞类型和复杂性状的因果网络。
+- 极端微生物转录因子可跨物种解耦抗旱与产量，优先在玉米小麦水稻多环境验证并解析互作网络。
+- 工程化高活性核糖核酸引导转座酶实现大片段定向整合，用于作物多基因堆叠和复杂位点重构。
+- 以泛基因组和结构变异为骨架，重点挖掘调控元件快速演化、水平转移基因及春化与花形态位点。
+- 用单细胞多组学、染色质可及性数量性状位点、构象捕获和扰动测序解析作物非编码变异到细胞类型与靶基因。
+- 大群体外显子与罕见变异挖掘大效应位点，结合多基因评分提升复杂性状预测和育种靶点优先级。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">An extremophile transgene improves drought resistance and yield in cereals</div>
+<div class="authors"><span class="authors-label">作者</span>Du, Linying; Li, Fangfang; Qian, Xu; Zhu, Hongqing; Fang, Chunhao; Wang, Chen; Qin, Zhen; Li, Bingbing; Wang, Suxin; Jiang, Ping; Hou, Yuting; Huang, Xueling; Tang, Dongling; Chen, Bin; Yang, Shiqi; Wang, Qiannan; Tian, Shijie; Sun, Zhangtong; Song, Liangliang; Yu, Ming; Xing, Tongfang; Liu, Yuling; Zhang, Shuangxing; Zhang, Peiyin; Feng, Wenxuan; Hu, Jin; Zhao, Jing; Zhan, Gangming; Li, Shumin; Wang, Yanyan; Wei, Jiangchun; Kang, Zhensheng; Mao, Hude</div>
+<div class="meta">nature.com · 相关度 10 · 极端微生物转录因子提高小麦、水稻和玉米抗旱性与产量，直接关联作物抗逆育种和产量协同改良。</div>
+<div class='summary'>标题：极端微生物来源的转基因提高谷物的抗旱性与产量
+
+摘要：干旱是限制全球作物生产的主要环境因素[1,2]。在中等干旱年份，作物生产力通常平均下降30–40%，而极端干旱会导致更大的降幅[3,4]。随着气候变化使干旱持续时间更长、强度更大，预计其对作物生产力的不利影响将加剧[5]。在气候变化加剧和世界人口增长的背景下，打破抗逆性与产量之间的权衡是推进作物遗传改良的关键，但这对于干旱胁迫而言具有挑战性[6]。本研究表明，异源表达 EpTFIIAγ——一个编码极端微生物地衣真菌共生体中渗透胁迫诱导转录因子的基因——可部分解耦抗逆性与籽粒产量之间的权衡，使水分亏缺条件下五个小麦品种的小区产量提高19.4–32.8%，并在温室和多个田间环境中使水稻和玉米的单株产量提高19.7–42.4%。EpTFIIAγ 与内源转录激活因子发生物理互作，协同增强胁迫响应性和发育性转录程序，同时提升光合能力与水分利用效率，并通过多种生理和发育方面的增强作用延缓衰老，最终提高籽粒产量。EpTFIIAγ 在多种作物中解耦拮抗性的胁迫响应与生物量生产通路，并提供了一种直接且广谱的策略，无论水分供应状况如何，均可可持续提高主粮作物产量。
+
+核心：
+1. 异源表达极端微生物地衣真菌共生体中渗透胁迫诱导的转录因子基因 EpTFIIAγ，可部分解耦抗逆性与籽粒产量之间的权衡。
+2. 在水分亏缺下，该基因使五个小麦品种的小区产量提高19.4–32.8%；在温室和多个田间环境中，使水稻和玉米单株产量提高19.7–42.4%。
+3. EpTFIIAγ 与内源转录激活因子物理互作，协同增强胁迫响应与发育转录程序，提高光合能力和水分利用效率，并延缓衰老，最终增加籽粒产量。
+4. 该基因在多种作物中解耦胁迫响应与生物量生产通路，为无论水分供应状况如何可持续提高主粮作物产量提供了直接、广谱的策略。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11151-w' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Licensing mechanisms during RNA-guided DNA integration by type I-F3 CAST</div>
+<div class="authors"><span class="authors-label">作者</span>Fatma, Shirin; Dubey, Shubham; Truong, Vinh H.; Park, Seong Guk; Wallace, Hailey M.; Florez Ariza, Alfredo Jose; King, Isabella; Kellogg, Elizabeth H.</div>
+<div class="meta">nature.com · 相关度 9 · I-F3 CAST的精准大片段DNA整合机制与工程化改造可直接启发作物基因组编辑和定点插入育种。</div>
+<div class='summary'>标题：I-F3型CAST介导RNA引导DNA整合过程中的许可机制
+
+摘要：大片段DNA载荷的精准基因组整合仍是基因组工程的核心挑战。CRISPR相关转座酶（CASTs）1,2通过将RNA引导的DNA识别与转座子介导的整合偶联，提供了一种有前景的解决方案。由于其卓越的靶向保真度，I-F3型CASTs一直是主要研究焦点1，但其RNA引导DNA整合的结构基础仍不清楚。在此，我们利用冷冻电镜、计算蛋白质设计和功能实验，报告了控制霍乱弧菌CAST（VchCAST）DNA整合活性的许可机制。结构解析得益于对TnsA的零样本计算重设计，该设计将整合活性提高近两个数量级，且未损害特异性。全整合复合物的结构揭示了控制整合机器在靶向位点激活的构象许可事件。多种组分（Cascade–TniQ、TnsC和TnsA–TnsB）在组装成全整合复合物时发生构象变化，而催化活性状态仅在完整组装中稳定。与现有CAST整合复合物结构的比较揭示了保守的结构特征，提示CASTs中RNA引导转座具有共同的分子基础。我们的发现确立了RNA引导DNA整合的一般机制框架，并表明蛋白质设计是工程化高活性CAST系统的有力策略。
+
+核心：
+1、利用冷冻电镜、计算蛋白质设计和功能实验，揭示了VchCAST RNA引导DNA整合的许可机制。
+2、对TnsA进行零样本计算重设计使整合活性提高近两个数量级且不损害特异性，从而支持了结构解析。
+3、全整合复合物结构显示Cascade–TniQ、TnsC和TnsA–TnsB组装时发生构象变化，催化活性状态仅在完整组装中稳定。
+4、与现有CAST整合复合物结构比较发现保守结构特征，提示RNA引导转座的共同分子基础，并表明蛋白质设计是工程化高活性CAST系统的有力策略。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11287-9' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Structural basis of RNA-guided DNA integration by type I CAST systems</div>
+<div class="authors"><span class="authors-label">作者</span>Finocchio, Giada; Oberli, Seraina; Lampe, George D.; Schmitz, Michael; Sternberg, Samuel H.; Jinek, Martin</div>
+<div class="meta">nature.com · 相关度 8 · I型CAST结构机制解析为理性改造CRISPR转座酶工具提供依据，可用于作物精准基因组工程。</div>
+<div class='summary'>标题：I型CAST系统RNA引导DNA整合的结构基础
+
+摘要：CRISPR相关转座酶（CASTs）通过将核酸酶缺陷型CRISPR–Cas系统的RNA引导靶向作用与Tn7样转座体复合物的组装相结合，实现位点特异性DNA整合1,2。理解这一复杂过程的详细机制对于将CAST系统工程化为可编程遗传工具至关重要3,4,5,6。I-F型Pseudoalteromonas CAST（Pse CAST）迄今在哺乳动物细胞中表现出最高活性7，并已通过定向进化被广泛改造8。然而，其持续的理性工程化需要解决我们对转座体组装和激活理解中的关键空白9。在此，我们利用冷冻电镜进行结构分析，并通过DNA转座实验验证，以可视化Pse CAST系统在一系列功能状态下的情况，这些状态定义了RNA引导DNA整合的逐步机制。Pse CAST靶向和转座酶募集复合物的结构揭示，R-loop形成诱导的Cascade–TniQ模块构象变化与靶DNA稳定化和TnsC七聚化相关。这进而通过TnsB羧基末端尾部与TnsAB转座酶的保守相互作用导致TnsAB转座酶的募集。最后，1.2 MDa Pse CAST转座体全复合物的结构揭示了TnsC–TnsB和TnsB–靶DNA相互作用与TnsB催化位点构象重塑之间的变构偶联，从而激活供体DNA整合。总之，这些发现为I型CAST系统RNA引导DNA整合建立了统一的机制蓝图，并为指导其用于基因组编辑应用的工程化提供了结构框架。
+
+核心：
+1. 利用冷冻电镜并经DNA转座实验验证，解析了Pse CAST在RNA引导DNA整合多个功能状态下的结构。
+2. R-loop形成诱导的Cascade–TniQ模块构象变化，与靶DNA稳定化及TnsC七聚化相关。
+3. TnsC七聚化通过TnsB羧基末端尾部的保守相互作用，导致TnsAB转座酶被募集。
+4. 1.2 MDa Pse CAST转座体全复合物结构显示，TnsC–TnsB和TnsB–靶DNA相互作用与TnsB催化位点构象重塑发生变构偶联，激活供体DNA整合，并为I型CAST机制及工程化提供结构框架。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11196-x' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Single-cell variant-to-enhancer-to-gene map for coronary artery disease</div>
+<div class="authors"><span class="authors-label">作者</span>Amrute, Junedh M.; Lee, Paul C.; Eres, Ittai; Yamawaki, Tracy; Lee, Chang Jie Mick; Chakraborty, Maharshi; Bredemeyer, Andrea; Sheth, Maya U.; Zhao, Quanyi; Nguyen, Trieu; Yuan, Eric; Plunkett Paletta, Hannah C.; Wang, Yizhou; Gurung, Rijan; Anene-Nzelu, Chukwuemeka; Lin, Wen-Ling; Qiu, Wei-Lin; Liang, Xue; Zhang, Yuntian; Williams-Rogers, Cassia; Oh, Joohee; Cui, Jixin; Wu, Roland S.; Graciani, Ruth Gómez; Seow, Wei Qiang; Kundu, Soumya; Li, Daniel Y.; Ramste, Markus; Lu, Daniel R.; Tan, Anthony; Kang, Chul Joo; Wagoner, Ryan E.; Alisio, Arturo; Hayat, Sikander; Kreisel, Daniel; Lavine, Kory J.; Kuppe, Christoph; Cheng, Paul; Hall, Ira M.; Gupta, Rajat M.; Hsu, Yi-Hsiang; Haldar, Saptarsi M.; Kramann, Rafael; Sallari, Richard; Sulem, Patrick; Chang, Howard Y.; Miller, Clint L.; Liu, Boxiang; Martin, Scott; Jackson, Simon; Andersson, Robin; Engreitz, Jesse M.; Foo, Roger S-Y; Li, Chi-Ming; Ason, Brandon; Quertermous, Thomas; Stitziel, Nathan O.</div>
+<div class="meta">nature.com · 相关度 8 · 单细胞caQTL、Hi-C与GWAS整合构建变异-增强子-基因图谱，方法可迁移到作物多组学调控解析。</div>
+<div class='summary'>标题：冠状动脉疾病的单细胞变异-增强子-基因图谱
+
+摘要：尽管冠状动脉疾病（CAD）的全基因组关联研究（GWAS）已鉴定出数百个位点，但大多数变异位于非编码区，掩盖了驱动疾病的因果基因程序和细胞类型。在此，我们对来自44人的冠状动脉进行了基因表达和染色质可及性的单核多组学分析，以构建全基因组单细胞变异-增强子-基因图谱。我们在主要血管细胞类型中鉴定了11,269个染色质可及性数量性状位点（caQTLs），包括平滑肌细胞（SMCs）中与CAD相关的caQTL。利用动态单细胞caQTL建模，我们表明变异对染色质的影响随SMC状态而变化。例如，rs658956通过破坏AP-1基序对FGGY-DT增强子造成的抑制，在SMCs向纤维肌细胞命运转变时被放大。我们接下来对15条人冠状动脉进行了全基因组高通量染色体构象捕获（Hi-C），表明ADAMTS7 CAD位点中的rs4887091对CCCTC结合因子占据和环强度具有等位基因依赖效应。整合Hi-C、Hi-C与染色质免疫沉淀以及体外CRISPRi，提名AMOTL2为远端SMC特异性CAD基因，其缺失促进增殖并抑制收缩特性。最后，对GWAS提名增强子进行阵列式Perturb-seq，汇聚到细胞外基质重塑作为核心SMC疾病程序。总之，这些发现为将非编码GWAS变异映射到人类疾病中的细胞类型、染色质状态和基因程序提供了框架。
+
+核心：
+1. 对44人的冠状动脉进行单核多组学分析，构建全基因组单细胞变异-增强子-基因图谱，并在主要血管细胞类型中鉴定11,269个caQTLs，包括SMC中CAD相关caQTLs。
+2. 动态单细胞caQTL建模显示变异对染色质的影响随SMC状态变化；rs658956通过破坏AP-1基序抑制FGGY-DT增强子，且该效应在SMC向纤维肌细胞命运转变时增强。
+3. 15条人冠状动脉Hi-C显示ADAMTS7 CAD位点rs4887091等位基因依赖地影响CCCTC结合因子占据和环强度；整合Hi-C、Hi-C与染色质免疫沉淀及体外CRISPRi，提名AMOTL2为远端SMC特异性CAD基因，其缺失促进增殖并抑制收缩特性。
+4. 对GWAS提名增强子的阵列式Perturb-seq汇聚于细胞外基质重塑这一核心SMC疾病程序。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11275-z' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Rare-variant genetic architecture of height in over 1.4 million individuals</div>
+<div class="authors"><span class="authors-label">作者</span>Kosmicki, Jack A.; Ganel, Liron; Watanabe, Kyoko; Joseph, Tyler; Gaynor, Sheila M.; Kessler, Michael D.; Backman, Joshua D.; Mbatchou, Joelle; Ziyatdinov, Andrey; Blair, David; Bovijn, Jonas; Verweij, Niek; Sun, Kathie Y.; Zhang, Chuanyi; Balasubramanian, Suganthi; Campos, Adrián I.; Charney, Alexander W.; Melander, Olle; Weinreb, Robert; Torres, Jason; Kuri-Morales, Pablo; Tapia-Conyer, Roberto; Alegre-Díaz, Jesús; Berumen, Jaime; Baras, Aris; Lotta, Luca A.; Marchini, Jonathan; Abecasis, Gonçalo R.; Ferreira, Manuel A. R.; Locke, Adam E.</div>
+<div class="meta">nature.com · 相关度 6 · 大规模罕见变异解析复杂性状遗传架构，可为作物稀有等位基因挖掘和复杂性状遗传解析提供思路。</div>
+<div class='summary'>标题：超过140万名个体中身高罕见变异的遗传架构
+
+摘要：成年身高具有高度遗传性、多基因性且易于测量，长期以来一直是人类遗传学的模式性状1,2。尽管身高相关常见遗传变异的图景已被广泛研究2，罕见变异仍相对未被探索1。在此，我们利用发现集中826,066个外显子的罕见蛋白改变变异，鉴定出207个身高相关基因，其中98%在另外624,567名个体中得到重复验证。最罕见且有害程度最高的一类变异——单例（频率&lt;0.0001%）推定功能缺失变异——涉及17个对身高有较大效应的基因，每等位基因效应从ACAN的−17 cm到FBN1的+11 cm，比常见身高相关变异的平均效应大52倍，并与常见变异多基因评分的1%尾部相当。若干基因（TET1、DTL和IGF2BP2）的效应量至少与已知孟德尔身高基因一样大，但缺乏有记录的身材或骨骼生长综合征，尤其是与身高增加相关的基因。我们的大规模测序研究阐明了身高罕见变异的遗传架构和等位基因异质性，为其大效应——通常与已知孟德尔综合征相似或更大——以及其对性状预测、临床评估和发现能力以促进药物靶点优先级排序的影响提供了独特见解。
+
+核心：
+1、在826,066个外显子的发现集中鉴定出207个身高相关基因，其中98%在额外624,567名个体中重复验证。
+2、最罕见且有害的单例（频率&lt;0.0001%）推定功能缺失变异涉及17个基因，每等位基因效应从ACAN的−17 cm到FBN1的+11 cm，约为常见身高变异平均效应的52倍，并与常见变异多基因评分的1%尾部相当。
+3、TET1、DTL和IGF2BP2等基因的效应量至少与已知孟德尔身高基因相当，但尚无记录的身材或骨骼生长综合征，尤其是与身高增加相关的基因。
+4、该大规模测序研究阐明了身高罕见变异的遗传架构和等位基因异质性，并为其对性状预测、临床评估及促进药物靶点优先级排序的发现能力提供了独特见解。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11345-2' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Heterogeneity co-evolves with architecture to determine colon cancer outcome</div>
+<div class="authors"><span class="authors-label">作者</span>Bertillot, Fabien; Hervé, Solène; Outla, Zuzana; Sever, Tolga; Drobjazko, Nelly; El Gendi, Mona; Binner, Mirjam; Hernandez, Maria O.; Kedei, Noemi; Kruse, Kai; Erkan, Erdogan Pekcan; Punovuori, Karolina; Pellinen, Teijo; Ahtiainen, Maarit; Böhm, Jan; Mecklin, Jukka-Pekka; Mäkinen, Markus J.; Haglund, Caj; Hagström, Jaana; Nikolaev, Mike; Gjorevski, Nikolce; Väyrynen, Juha P.; Najumudeen, Arafath K.; Lütolf, Matthias; Seppälä, Toni T.; Wickström, Sara A.; Miroshnikova, Yekaterina A.</div>
+<div class="meta">nature.com · 相关度 5 · 深度学习结合空间转录组解析组织架构与细胞状态，可启发作物空间组学和高通量表型分析。</div>
+<div class='summary'>标题：异质性与组织结构共同演化决定结肠癌结局
+
+摘要：起源于遗传、表观遗传和表型多样性的瘤内异质性在癌症中普遍存在，并且是治愈性治疗的根本障碍1,2。这些异质性细胞状态如何在肿瘤内出现并共同演化，仍知之甚少。在此，我们开发了一个深度学习框架，可在亚细胞分辨率量化结直肠癌组织架构和细胞核形态，以预测患者结局。将该框架与空间转录组学、多重免疫荧光和患者来源类器官相结合，我们识别出肿瘤架构与癌细胞状态之间的共同演化关系。我们识别出结直肠癌中的架构界面，这些界面通过促进不同的癌症干细胞程序来驱动细胞状态多样化。具体而言，组织碎片化产生压缩力并激活YAP，抑制经典干细胞程序并诱导胎儿/再生干细胞状态，这些状态最初表现为具有部分上皮-间质转化（EMT）特征的混合状态。随后，通过TGFβ进行的肿瘤-基质通讯将这些状态多样化为不同的干细胞和EMT状态。反过来，β-catenin活性调节肿瘤细胞对架构线索的反应性。总体而言，这项工作识别出细胞状态与组织架构之间的一个前馈环路，该环路驱动癌症异质性和细胞状态多样化。基于机器学习的分析利用这种共依赖关系，独立于突变状态或癌症分期来预测患者结局。
+
+核心：
+1、研究建立深度学习框架，在亚细胞分辨率量化结直肠癌组织架构与细胞核形态以预测患者结局，并结合空间转录组学、多重免疫荧光和患者来源类器官进行分析。
+2、研究发现肿瘤架构与癌细胞状态存在共同演化关系；结直肠癌中的架构界面通过促进不同的癌症干细胞程序驱动细胞状态多样化。
+3、组织碎片化产生的压缩力激活YAP，抑制经典干细胞程序并诱导胎儿/再生干细胞状态，初期呈具部分EMT特征的混合状态；随后TGFβ介导的肿瘤-基质通讯使其分化为不同干细胞和EMT状态，β-catenin活性则调节肿瘤细胞对架构线索的反应性。
+4、细胞状态与组织架构之间的前馈环路驱动癌症异质性和细胞状态多样化，机器学习分析可利用这种共依赖关系，独立于突变状态或癌症分期预测患者结局。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11301-0' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Transcription from megabase-scale heterochromatin generates neural barcodes</div>
+<div class="authors"><span class="authors-label">作者</span>Buckley, Alex; Vetralla, Carlo; Rose, Brendan; Gada, Jash; Servito, Gabrielle; Hafner, Antonina; Murphy, Sedona; Mui, Michael; Boettiger, Alistair Nicol; Canzio, Daniele</div>
+<div class="meta">nature.com · 相关度 5 · 单分子染色质追踪揭示异染色质内转录和三维基因组调控，可为作物染色质结构与基因表达研究提供方法思路。</div>
+<div class='summary'>标题：兆碱基尺度异染色质转录产生神经条形码
+
+摘要：异染色质通常抑制基因，但有些基因却反常地需要异染色质才能被激活。同一染色质环境如何既能沉默又能促进转录？本文通过研究成簇的原钙黏蛋白（Pcdh）基因座来回答这一问题；在该基因座中，部分基因随机表达，而大多数保持沉默。在神经元中，Pcdh基因的随机和组合表达产生独特的细胞表面条形码，这是自我–非我识别和神经回路组装所必需的。通过将Pcdh基因和神经发育细胞类型的RNA标记与单分子染色质追踪和随机光学重建显微镜相结合，我们发现，随着这些基因在发育过程中被激活，一个包含Pcdh基因的紧凑异染色质结构域形成。Pcdh转录发生在该紧凑结构域内，并通读下游基因，而远端增强子必须进入该结构域才能接触目标启动子。小鼠遗传扰动表明，相反的基因组折叠力协同建立Pcdh基因座架构并促进Pcdh随机表达。具体而言，DNA环挤出使增强子能够突破异染色质并找到目标启动子，而异染色质驱动的区室化支持扩大的增强子–启动子搜索空间。这些发现揭示了一个对脊椎动物神经系统发育至关重要的过程，并提示了转录如何在看似沉默的染色质环境中发生的机制。
+
+核心：
+1、在Pcdh基因座中，发育过程中的基因激活伴随一个包含Pcdh基因的紧凑异染色质结构域形成；Pcdh转录在该结构域内发生并通读下游基因。
+2、远端增强子必须进入该异染色质结构域才能接触目标启动子。
+3、小鼠遗传扰动提示，DNA环挤出使增强子突破异染色质寻找目标启动子，而异染色质驱动的区室化扩大增强子–启动子搜索空间，二者协同建立Pcdh基因座架构并促进随机Pcdh表达。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11311-y' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-18</span>
+</div>
+<div class="title">Structural and regulatory evolution across the genus Hordeum</div>
+<div class="authors"><span class="authors-label">作者</span>Feng, Jia-Wu; Jiang, Congcong; Strejčková, Beáta; Szecówka, Marek; Haraldsson, Einar Baldvin; Lux, Thomas; An, Chaodan; Bayer, Micha; Bertrand, Yann J. K.; Chudecká, Marie; Villanueva Corrales, Simón; Čegan, Radim; Fiebig, Anne; Gao, Guangqi; Haghi, Reza; Himmelbach, Axel; Jin, Yanlong; Krak, Karol; Komatsuda, Takao; Mahelka, Václav; Mayer, Klaus F. X.; Melonek, Joanna; Pecinka, Ales; Sakuma, Shun; Šimková, Hana; Small, Ian; Spannagl, Manuel; Stein, Nils; Toegelová, Helena; Waugh, Robbie; Wicker, Thomas; Zhang, Hailin; Zhu, Zihao; Šafář, Jan; Kopecký, David; Blattner, Frank R.; Yang, Ping; von Korff, Maria; Mascher, Martin</div>
+<div class="meta">nature.com · 相关度 10 · 大麦属染色体级比较基因组、结构变异与调控演化直接启发作物野生近缘种利用和育种。</div>
+<div class='summary'>标题：大麦属（Hordeum）的结构与调控演化
+
+摘要：大麦属（Hordeum）包括栽培大麦及其野生近缘种，是一类在演化、生态和农业上具有重要意义的禾草。在此，我们构建了一个染色体水平的比较基因组资源，涵盖所有已确认的二倍体大麦属物种以及代表性多倍体谱系。比较分析揭示了广泛的结构变异，包括倒位和染色体重排，这些变异破坏近端共线性，并反映谱系特异的基因组重塑。单拷贝基因系统发育识别出古老杂交、片段交换和渐渗，揭示了大麦属多样化过程中普遍存在的网状演化。我们发现从黍亚科（Panicoideae）禾草向大麦属的广泛水平基因转移，许多转移基因显示出转录和功能整合的证据。逆转录转座子扩增解释了基因组大小变异，并为多倍体基因组演化提供了见解。全基因组比对揭示了相反的演化动态：编码序列保持高度保守，而调控元件经历快速更替，为表型演化提供了丰富的调控多样性来源。针对春化和颖片发育的案例研究表明，调控序列和编码序列的自然变异如何影响开花时间和花形态。这一综合性泛基因组框架确立了大麦属作为研究基因组演化、结构变异和适应性性状遗传基础的模型，为大麦改良提供了新途径。
+
+核心：
+1、构建了覆盖所有已确认二倍体大麦属物种及代表性多倍体谱系的染色体水平比较基因组资源，揭示广泛结构变异与谱系特异的基因组重塑。
+2、单拷贝基因系统发育显示古老杂交、片段交换和渐渗，表明大麦属多样化过程中存在普遍网状演化；并发现从黍亚科向大麦属的广泛水平基因转移，许多转移基因有转录和功能整合证据。
+3、逆转录转座子扩增解释基因组大小变异，并为多倍体基因组演化提供见解；全基因组比对显示编码序列高度保守而调控元件快速更替。
+4、春化和颖片发育案例表明调控与编码序列的自然变异影响开花时间和花形态；该泛基因组框架支持大麦属作为基因组演化、结构变异和适应性性状遗传基础研究的模型，并为大麦改良提供新途径。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11332-7' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-18</span>
+</div>
+<div class="title">Widespread deciduousness reveals diverse Amazonian phenological strategies</div>
+<div class="authors"><span class="authors-label">作者</span>Song, Guangqin; Hughes, Alice C.; Lian, Xu; Zeng, Xiang; Saleska, Scott R.; Huete, Alfredo; Albert, Loren P.; Xu, Xiangtao; Peñuelas, Josep; Zohner, Constantin M.; Detto, Matteo; Wright, S. Joseph; Nelson, Bruce W.; Chen, Shuli; Guo, Zhengfei; Malhi, Yadvinder; Li, Xing; Lin, Ziyu; Su, Yanjun; Xiao, Jingfeng; Zhao, Yingyi; Zhu, Peng; Liu, Lingli; Wu, Jin</div>
+<div class="meta">nature.com · 相关度 6 · 遥感加机器学习的物候解析可迁移到作物高通量表型与气候响应监测。</div>
+<div class='summary'>标题：广泛的落叶现象揭示亚马逊多样的物候策略
+
+摘要：亚马逊雨林是区域和全球碳循环的基石，并广泛被视为和建模为常绿生态系统。然而，这一主流观点掩盖了叶片物候在精细尺度上的显著变异，限制了预测生态系统对气候变化响应的能力。本文通过结合10米Sentinel-2观测与机器学习，揭示了整个流域普遍存在、具有空间结构的季节性落叶现象。在亚马逊70.0%的区域，落叶至少比展叶提前3个月，形成落叶性与绿度季节性之间显著的不同步，而其余区域表现出近乎同步的物候。水文气候成为与这种不同步相关的主导因素，覆盖51.6%的区域，其次是土壤属性（33.2%）和光照可用性（15.2%）。受落叶性与冠层绿度之间广泛解耦的启发，我们将受落叶性约束的叶片周转及由此产生的叶龄人口统计纳入生态生理模型，在流域79.9%的区域，使模拟的总初级生产力与卫星反演的光合季节性的季节一致性得到空间上广泛的改善。这些发现挑战了关于亚马逊物候的传统观点，表明此前被忽视的落叶性影响亚马逊碳动态。将这些认识纳入基于过程的模型，对于改进对亚马逊气候—森林反馈的预测以及理解其在加速全球变化下的生态功能至关重要。
+
+核心：
+1. 结合10米Sentinel-2观测与机器学习，研究发现亚马逊流域普遍存在具有空间结构的季节性落叶现象；70.0%区域落叶至少比展叶提前3个月，与绿度季节性显著不同步，其余区域近乎同步。
+2. 水文气候是与该不同步相关的主导因素（51.6%），其次为土壤属性（33.2%）和光照可用性（15.2%）。
+3. 将受落叶性约束的叶片周转和叶龄人口统计纳入生态生理模型后，流域79.9%区域模拟总初级生产力与卫星反演光合季节性的季节一致性得到改善。
+4. 这些发现挑战亚马逊常绿的传统观点，表明此前被忽视的落叶性影响碳动态，并强调将其纳入基于过程模型的重要性。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11284-y' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-18</span>
+</div>
+<div class="title">Injury-induced signalling coordinates immunity and cannibalism in locusts</div>
+<div class="authors"><span class="authors-label">作者</span>Han, Weikang; Lu, Tingting; Xie, Wenkun; Yuan, Jinxi; Lu, Chengwei; Shang, Lei; Wang, Guirong; Hansson, Bill S.; Chang, Hetan</div>
+<div class="meta">nature.com · 相关度 6 · 飞蝗损伤信号、嗅觉受体与共生菌途径为作物害虫防控提供潜在分子靶点。</div>
+<div class='summary'>标题：损伤诱导的信号协调蝗虫的免疫与同类相食
+
+摘要：同类相食，即取食同种个体，在动物界广泛存在，并可深刻影响个体适合度和种群动态1,2。尽管有利于同类相食的生态和社会条件已被充分记录2，但触发同类相食攻击的分子信号仍知之甚少。本研究发现，在飞蝗（Locusta migratoria）中，愈创木酚——一种在损伤后释放增强的挥发性化合物——吸引群居若虫并诱导同类相食行为。愈创木酚由嗅觉受体 LmOR36 和 LmOR34 检测，破坏任一受体都会消除吸引作用，从而削弱同类相食的诱导。愈创木酚由血淋巴共生菌 Enterobacter hormaechei 合成。损伤促进细菌在伤口部位聚集，通过一组香草酸脱羧酶基因导致愈创木酚产量升高；删除该基因簇会消除愈创木酚的产生及其行为效应。值得注意的是，愈创木酚最初在损伤后作为有益信号发挥作用。愈创木酚激活受伤蝗虫的免疫相关通路，增强病原体抗性并提高轻微损伤后的存活率。然而，当愈创木酚释放超过由损伤严重程度决定的阈值时，它作为外部线索吸引同类相食者。同类相食的蝗虫利用这种与免疫相关的气味定位严重受伤的同种个体，从而获得营养资源和免疫系统益处。总之，我们的发现鉴定了一种将免疫防御与同类相食行为联系起来的微生物—化学机制，并为操纵依赖同类相食的种群动态提供了潜在的分子靶点。
+
+核心：
+1、在飞蝗中，损伤后释放增强的愈创木酚吸引群居若虫并诱导同类相食；其被 LmOR36 和 LmOR34 检测，破坏任一受体都会消除吸引并削弱同类相食的诱导。
+2、愈创木酚由血淋巴共生菌 Enterobacter hormaechei 合成；损伤促使细菌在伤口聚集，并经香草酸脱羧酶基因簇提高产量，删除该基因簇会消除其产生和行为效应。
+3、愈创木酚在损伤后最初作为有益信号，激活免疫相关通路，增强病原体抗性并提高轻微损伤后的存活率。
+4、当愈创木酚释放超过由损伤严重程度决定的阈值时，它成为吸引同类相食者的外部线索，后者借该免疫相关气味定位严重受伤的同种个体并获得营养与免疫益处；该微生物—化学机制将免疫防御与同类相食行为联系起来，并提供潜在分子靶点。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11297-7' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-18</span>
+</div>
+<div class="title">TransA-MERFISH reveals divergent post-retinal direction-selective circuits</div>
+<div class="authors"><span class="authors-label">作者</span>Wang, Fei; Zhang, Lin; Chang, Siyuan; Liu, Can; Hu, Jitao; Zhao, Mengya; Tsai, Nicole Y.; Nimkar, Kushal; Zhang, Shaobo; Shadrach, Jennifer L.; Chen, Xiaoke; Kaltschmidt, Julia A.; Gan, Lin; Yao, Shenqin; Shekhar, Karthik; Feinberg, Evan H.; Duan, Xin</div>
+<div class="meta">nature.com · 相关度 5 · TransA-MERFISH将神经示踪与空间转录组结合，可启发作物组织细胞类型空间图谱构建。</div>
+<div class='summary'>标题：TransA-MERFISH揭示视网膜后方向选择性回路的分化
+
+摘要：神经科学的一个主要目标是绘制信息流经大脑时的转化图谱。例如，视觉层级许多层次的神经元对运动方向具有选择性。然而，运动选择性计算与视觉层级各阶段细胞类型之间的联系仍未被识别。描绘这些关系的关键第一步是绘制连接不同运动选择性细胞类型的接线图。在此，我们建立了一种系统性的、细胞类型特异性的回路绘图方法，将顺行跨神经元荧光示踪剂（mWGA–mCherry）与空间转录组学（多重误差稳健荧光原位杂交（MERFISH））结合，建立TransA-MERFISH。我们使用TransA-MERFISH在细胞类型分辨率上全面绘制了上丘（SC）中四个视网膜神经节细胞亚类的突触靶细胞类型。这些实验意外揭示，视网膜ON–OFF方向选择性神经节细胞（ooDSGCs）支配若干方向选择性SC细胞类型，但不支配一个先前报道显示强方向选择性反应的SC细胞类型。我们使用正交方法验证了这些结果，并证明了TransA-MERFISH的敏感性和特异性。在消融视网膜方向选择性回路前后对SC活动进行的功能研究证实，这些计算上不同、依赖ooDSGC和不依赖ooDSGC的方向选择性细胞类型混杂于SC中。总之，我们的研究建立了TransA-MERFISH作为一个在细胞类型水平绘制接线图的稳健框架，并揭示了早期视觉处理中运动检测的分化计算机制。
+
+核心：
+1、建立TransA-MERFISH，将mWGA–mCherry顺行跨神经元荧光示踪与MERFISH空间转录组学结合，用于细胞类型特异性回路绘图。
+2、在上丘以细胞类型分辨率全面绘制四个视网膜神经节细胞亚类的突触靶细胞类型。
+3、意外发现ooDSGCs支配多种方向选择性上丘细胞类型，但不支配先前报道具强方向选择性反应的一种上丘细胞类型；正交方法验证了结果及方法的敏感性和特异性。
+4、消融视网膜方向选择性回路前后的SC功能研究证实，依赖和不依赖ooDSGC的计算上不同的方向选择性细胞类型混杂于上丘。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11235-7' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature</span>
+<span class="card-date">2026-11-18</span>
+</div>
+<div class="title">Hypothalamic volume and cell-type changes in ageing and Alzheimer’s disease</div>
+<div class="authors"><span class="authors-label">作者</span>Yu, Doudou; Germann, Jürgen; Murtaza, Ghulam; Hajdarovic, Kaitlyn H.; Babcock, Kelsey R.; Dehkordi, Shiva Kazempour; Jackson, Alexander C.; Delalle, Ivana; Orr, Miranda E.; Zare, Habil; Singh, Ritambhara; MacCoss, Michael J.; Noble, William Stafford; Vlassenko, Andrei G.; Goyal, Manu S.; Webb, Ashley E.</div>
+<div class="meta">nature.com · 相关度 5 · 大规模单核转录组图谱结合机器学习解析细胞类型变化，可迁移到作物单细胞组学与细胞类型特异调控研究。</div>
+<div class='summary'>标题：衰老与阿尔茨海默病中下丘脑体积及细胞类型的变化
+
+摘要：代谢、应激反应、睡眠、昼夜节律和神经内分泌过程的改变是衰老和神经退行性变的关键特征。这些基本过程受下丘脑调节，但其功能不同的亚区和细胞类型在人类衰老和阿尔茨海默病（AD）期间如何变化仍很大程度上未被探索。在此，我们提出 HypoAD，这是一个衰老和 AD 中人类下丘脑的图谱，包括来自 458 个个体的高分辨率磁共振成像，以及来自年轻参与者、AD 患者和年龄匹配的非痴呆对照参与者的 614,403 个细胞核的单核 RNA 测序。我们发现，调控代谢、应激和昼夜节律的下丘脑亚区尤其脆弱，在衰老和 AD 中体积和基因表达均出现显著变化。在分子水平上，机器学习模型将炎症反应和昼夜节律调节因子识别为 AD 的关键细胞预测因子。这些特征反映在特定细胞类型中：小胶质细胞转变为促炎状态，而睡眠调节和昼夜节律调节下丘脑亚区内的抑制性神经元表现出最显著的转录改变，包括配体–受体相互作用和 G 蛋白偶联受体信号传导的紊乱。HypoAD 提供了衰老和 AD 中人类下丘脑的高分辨率体积图谱和转录组图谱，将生活方式和行为变化与相关体积和分子通路联系起来。此外，HypoAD 提供了研究下丘脑功能障碍的框架，并为旨在减轻生理紊乱以潜在减缓疾病进展的靶向干预建立了路线图。
+
+核心：
+1、研究构建了 HypoAD 图谱，整合 458 个个体的高分辨率磁共振成像和 614,403 个细胞核的单核 RNA 测序数据。
+2、调控代谢、应激和昼夜节律的下丘脑亚区在衰老和 AD 中尤其脆弱，体积和基因表达均发生显著变化。
+3、机器学习模型将炎症反应和昼夜节律调节因子识别为 AD 的关键细胞预测因子；小胶质细胞转向促炎状态，睡眠和昼夜节律调节亚区内的抑制性神经元出现最显著的转录改变。
+4、HypoAD 提供了高分辨率体积图谱、转录组图谱及研究下丘脑功能障碍和靶向干预的框架。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41586-026-11305-w' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+<section class='journal' id='Nature_Genetics'><h2>Nature Genetics</h2>
+<div class='trends'>近期趋势是从单一参考和单组学转向泛基因组、时空组学及调控与效应子机制驱动的精准设计。
+- 抗虫育种：系统挖掘昆虫效应子及靶标抗性蛋白，解析变异插入区，设计持久抗性。
+- 构建作物端粒到端粒泛基因组与图泛基因组，整合结构变异、着丝粒和泛转录/代谢组提升关联解析。
+- 用时空可变基因框架解析作物发育与逆境响应，锁定组织特异关键模块。
+- 借鉴增强子穷尽重排与全胚胎报告基因检测，解析顺式调控语法，指导组织特异表达元件设计。
+- 建立作物数量性状位点—基因编辑筛选与表型尺度转换流程，连接变异、靶基因和复杂表型。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-26</span>
+</div>
+<div class="title">A brown planthopper effector promotes virulence by targeting the rice resistance protein BPH6</div>
+<div class="authors"><span class="authors-label">作者</span>Wang, Jing; Zhang, Jing; Guo, Jianping; Rao, Weiwei; Gao, Mingyang; Guan, Wei; Li, Tianzhu; Cheng, Yichen; Yang, Jing; Xing, Binglin; Wang, Jiaqi; Du, Bo; Chen, Rongzhi; Zhu, Lili; Deng, Zhao; Qin, Peng; Yang, Yuanzhu; Walling, Linda L.; He, Guangcun</div>
+<div class="meta">nature.com · 相关度 10 · 直接解析水稻抗褐飞虱蛋白被效应子靶向的机制，对作物抗虫育种和持久抗性策略高度相关。</div>
+<div class='summary'>标题：一种褐飞虱效应子通过靶向水稻抗性蛋白 BPH6 促进其致害性
+
+摘要：培育抗性作物是控制害虫的一种有效且可持续的策略，但强毒性昆虫种群的出现不断削弱这一策略。昆虫克服寄主植物抗性的分子基础在很大程度上仍不清楚。在此，我们鉴定了褐飞虱（BPH）中抑制 BPH6 的肠道蛋白 GPS6（Gut Protein Suppressing BPH6）。GPS6 在强毒性褐飞虱的肠道中高表达，并经由口器递送到水稻中，以抑制抗性基因 Bph6 所赋予的抗性。GPS6 特异性结合 BPH6 的一个可变插入区（氨基酸 586–790），从而破坏 BPH6–OsEXO70H3 的关联，损害胞吐作用，并减弱防御相关激素信号传导和木质素沉积。相反，在易感水稻中，Gps6 触发防御反应并抑制昆虫取食，造成适合度代价。我们的发现揭示了一种此前未被认识的效应子介导机制，昆虫通过该机制中和植物抗性蛋白，为作物持久抗虫性策略提供了信息。
+
+核心：
+1、研究鉴定了褐飞虱肠道蛋白 GPS6，其在强毒性褐飞虱肠道中高表达，并可经口递送到水稻中抑制 Bph6 介导的抗性。
+2、GPS6 特异性结合 BPH6 的氨基酸 586–790 可变插入区，破坏 BPH6–OsEXO70H3 关联，损害胞吐并减弱防御相关激素信号和木质素沉积。
+3、在易感水稻中，Gps6 触发防御反应并抑制昆虫取食，造成适合度代价。
+4、该研究揭示昆虫通过效应子中和植物抗性蛋白的机制，为作物持久抗虫策略提供信息。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02859-6' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Uncovering directionally and temporally variable genes with STAVAG</div>
+<div class="authors"><span class="authors-label">作者</span>Shen, Qunlun; Gai, Kuo; Li, Shang; Yang, Fangkun; Cui, Hanbin; Zhang, Shuqin; Zhang, Shihua</div>
+<div class="meta">nature.com · 相关度 7 · 提出空间/时间可变基因识别框架，可迁移到作物空间转录组和发育时序分析。</div>
+<div class='summary'>标题：利用STAVAG揭示方向可变基因和时间可变基因
+
+摘要：空间可变基因（SVGs）对于理解空间转录组学中的空间异质性至关重要。然而，SVGs难以与既定的生物学轴对齐，且缺乏直接的机制解释，从而限制了它们为下游实验或临床应用提供信息的能力。在此，我们引入方向可变基因（DVGs）和时间可变基因（TVGs）的概念。此外，我们提出一个统一框架STAVAG（用于识别方向可变基因和时间可变基因的空间或时间辅助框架），其对空间或时间信息建模以识别DVGs和TVGs。STAVAG有效识别具有生物学意义的DVGs，用于揭示与肿瘤微环境中恶性—免疫—基质结构对齐的预后相关基因模块，识别三维脑数据中的标记基因，并检测调控涡虫再生的12个极化基因。此外，通过追踪心肌梗死进展和组织发育，STAVAG揭示可作为心肌梗死超急性期候选生物标志物的关键TVGs。STAVAG还识别参与小鼠胎盘形成的全局和局部基因模块，以及在小鼠胚胎发育过程中动态演变的组织特异性和交互性TVG模块。
+
+核心：
+1、提出方向可变基因（DVGs）和时间可变基因（TVGs）概念，并提出统一框架STAVAG，通过建模空间或时间信息识别DVGs和TVGs。
+2、STAVAG可识别具有生物学意义的DVGs，包括与肿瘤微环境恶性—免疫—基质结构对齐的预后相关基因模块、三维脑数据中的标记基因，以及调控涡虫再生的12个极化基因。
+3、STAVAG通过追踪心肌梗死进展和组织发育揭示关键TVGs，并识别小鼠胎盘形成中的全局和局部基因模块，以及小鼠胚胎发育中动态演变的组织特异性和交互性TVG模块。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02853-y' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-24</span>
+</div>
+<div class="title">Exhaustive rearrangement of an enhancer reveals that dependency-syntax encodes tissue specificity</div>
+<div class="authors"><span class="authors-label">作者</span>Solvason, Joe J.; Tellez, Krissie; Lim, Fabian; Wang, Qiyang; Song, Benjamin P.; Grudzien, Jessica L.; Le, Sophia H.; Olson, Katrina M.; Jindal, Granton A.; Farley, Emma K.</div>
+<div class="meta">nature.com · 相关度 6 · 系统解析增强子语法与组织特异性，对作物调控元件设计和表达精准调控有启发。</div>
+<div class='summary'>标题：增强子的穷尽式重排揭示依赖性语法编码组织特异性
+
+摘要：增强子指导精确的基因表达模式，但语法——即转录因子结合位点（TFBSs）的组织方式——如何塑造增强子活性和组织特异性仍不清楚。在此，我们在海鞘（Ciona）胚胎中测试了 ETS 和 GATA TFBSs 的 460,800 种组织方式。所有元件均含有相同数量、类型和亲和力的 TFBSs，但仅 18% 有活性。单个 TFBS 的方向翻转可将 54,000 个无活性元件转化为功能性增强子，确立语法是增强子活性的关键决定因素，并揭示严格的语法规则。我们鉴定出一些增强子语法，其活性取决于不同亲和力 TFBSs 的位置（依赖性语法），以及无论 TFBS 亲和力位置如何均有活性的稳健语法。我们开发了单细胞全胚胎大规模并行报告基因检测（SEMPRA），其显示依赖性语法对于维持对反式环境的敏感性和组织特异性至关重要，而稳健语法产生广泛活跃的增强子。我们的穷尽式增强子重排结合全胚胎 MPRA 和 SEMPRA 揭示，增强子语法调节对细胞环境的响应性，从而编码组织特异性。
+
+核心：
+1. 在海鞘胚胎中测试了 460,800 种 ETS 和 GATA TFBSs 的组织方式；在 TFBS 数量、类型和亲和力相同的情况下，仅 18% 的元件有活性。
+2. 单个 TFBS 方向翻转可将 54,000 个无活性元件转化为功能性增强子，表明语法是增强子活性的关键决定因素，并揭示严格的语法规则。
+3. 鉴定出活性取决于不同亲和力 TFBS 位置的依赖性语法，以及不受 TFBS 亲和力位置影响的稳健语法。
+4. SEMPRA 显示依赖性语法对维持反式环境敏感性和组织特异性至关重要，稳健语法产生广泛活跃的增强子；增强子语法通过调节对细胞环境的响应性编码组织特异性。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02838-x' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-23</span>
+</div>
+<div class="title">A draft mouse pangenome graph reference</div>
+<div class="authors"><span class="authors-label">作者</span>Macias-Velasco, Juan F.; Garza, John E.; Zhang, Wenjin; Wu, Wanying; Xu, Zheng; Fu, Qichen; Albracht, Derek A.; Tomlinson, Chad; Belter, Edward A.; Su, Hang; Vivek, Narayan; Kharitonova, Elena; Shen, Yin; Li, Yun; Hu, Ming; Li, Yang E.; Wang, Ting</div>
+<div class="meta">nature.com · 相关度 8 · 小鼠图泛基因组和单倍型分析流程可借鉴到作物图泛基因组、结构变异和等位基因特异分析。</div>
+<div class='summary'>标题：小鼠泛基因组图参考草案
+
+摘要：小鼠是基础模式生物，但大多数基因组分析仍依赖线性参考基因组，而这些参考基因组无法捕获实验室品系的遗传多样性。我们提出了三个碱基级小鼠泛基因组图，均以C57BL/6J端粒到端粒（mT2T）为骨架：一个19品系的小鼠泛基因组草案；由构成协作交叉（CC）可枚举单倍型空间的8个CC奠基者组成的奠基者泛基因组（FP）；以及CC泛基因组，即在FP基础上加入来自40个CC重组近交系的个性化二倍体单倍型。这种个性化方法可从短读长全基因组测序中恢复每只动物的二倍体基因组，与预期镶嵌体的平均一致率为99.2%，并在极低覆盖度的Diversity Outbred动物中具有显著可重复性，为逐样本组装提供了一种经济有效的替代方案。与GRCm38或mT2T相比，比对到FP可提高读段定位的质量和准确性，减少参考等位基因偏倚并提高变异检测灵敏度。这些图支持甲基化的单倍型特异性分析，以及表达和染色质可及性的等位基因特异性分析。
+
+核心：
+1、构建了三个碱基级小鼠泛基因组图：基于C57BL/6J mT2T骨架的19品系草案泛基因组、8个CC奠基者的FP，以及加入40个CC重组近交系个性化二倍体单倍型的CC泛基因组。
+2、该个性化方法可从短读长全基因组测序恢复个体二倍体基因组，与预期镶嵌体平均一致率为99.2%，并在极低覆盖度的Diversity Outbred动物中显示显著可重复性。
+3、与GRCm38或mT2T相比，比对到FP可提高读段定位的质量和准确性，降低参考等位基因偏倚并提高变异检测灵敏度。
+4、这些图可用于甲基化的单倍型特异性分析，以及表达和染色质可及性的等位基因特异性分析。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02842-1' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-19</span>
+</div>
+<div class="title">Optimizing phenotype scale improves genetic analyses in large-scale biobanks</div>
+<div class="authors"><span class="authors-label">作者</span>Huang, Zhenhong; Costantino, Manuela; Dahl, Andy</div>
+<div class="meta">nature.com · 相关度 8 · 表型尺度优化可改善GWAS与非加性/加性遗传分析，对作物复杂性状遗传解析和预测有直接借鉴。</div>
+<div class='summary'>标题：优化表型尺度可改善大规模生物样本库中的遗传分析
+
+摘要：大规模生物样本库使得跨数千种表型开展日益复杂的遗传分析成为可能。然而，研究很少考虑表型尺度是否合适，而这会显著影响对遗传结构的推断。在此，我们提出 SIQReg，它通过最小化表型分位数之间的异质性来学习数据驱动的表型尺度。在 25 个英国生物样本库复杂性状中，SIQReg 对其中 24 个拒绝了默认尺度。总体而言，SIQReg 得到的尺度介于默认尺度和对数尺度之间，表明这些性状既不是纯加性的，也不是纯乘性的。SIQReg 改善了非加性和加性遗传分析。它消除了大多数非加性信号，包括 97% 的方差数量性状位点，表明这些信号可能是尺度诱导的，同时保留了生物学上合理的非加性信号。它同时提高了加性信号的检验功效，使全基因组关联位点和转录组全关联基因的识别分别增加 11% 和 13%，使多基因预测准确度提高 10%，并识别出多 50% 的高风险个体。这些增益在不同祖先群体中得到重复。我们的结果确立 SIQReg 为一种有原则的表型尺度转换方法，可改善复杂性状的遗传分析。
+
+核心：
+1. SIQReg 通过最小化表型分位数之间的异质性学习数据驱动的表型尺度；在 25 个英国生物样本库复杂性状中，它对 24 个拒绝了默认尺度。
+2. SIQReg 的尺度通常介于默认尺度与对数尺度之间，说明这些性状既非纯加性也非纯乘性。
+3. SIQReg 消除大多数非加性信号（包括 97% 的方差数量性状位点），提示其可能由尺度诱导，同时保留生物学上合理的非加性信号；并提升加性信号功效：全基因组关联位点和转录组全关联基因识别分别增加 11% 和 13%，多基因预测准确度提高 10%，高风险个体识别增加 50%。
+4. 这些增益在不同祖先群体中可重复，结果支持 SIQReg 作为一种改善复杂性状遗传分析的有原则的表型尺度转换方法。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02826-1' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-18</span>
+</div>
+<div class="title">Regularized ensemble polygenic risk prediction with GWAS summary statistics</div>
+<div class="authors"><span class="authors-label">作者</span>Zhao, Zijie; Dorn, Stephen; Wu, Yuchang; Yang, Xiaoyu; Beckerman, Alexander; Jin, Jin; Lu, Qiongshi</div>
+<div class="meta">nature.com · 相关度 7 · 仅用GWAS汇总统计构建集成多基因风险预测，可启发作物基因组选择和多群体预测。</div>
+<div class='summary'>标题：基于GWAS汇总统计量的正则化集成多基因风险预测
+
+摘要：集成学习已成为提高多基因风险评分（PRS）预测准确性的基石，近期几乎所有多祖先PRS方法都将集成学习作为最后一步。然而，现有集成方法需要个体水平基因型数据进行模型训练，限制了其实际应用，尤其是在基因组样本不足的非欧洲人群中。在此，我们介绍一个统计框架，仅使用全基因组关联研究（GWAS）汇总统计量，整合大量候选PRS模型来构建正则化集成PRS。通过对多个性状和人群的广泛分析，我们证明该方法在同一祖先群体内及跨祖先群体中均持续优于最先进的PRS方法。该框架能够将新开发的PRS模型与现有模型无缝整合，为未来PRS的开发和应用提供可扩展的通用解决方案。
+
+核心：
+1、现有集成方法需要个体水平基因型数据训练模型，限制了实际应用，尤其在基因组样本不足的非欧洲人群中。
+2、作者提出一个仅使用GWAS汇总统计量、整合大量候选PRS模型来构建正则化集成PRS的统计框架。
+3、在多个性状和人群中的广泛分析显示，该方法在同一祖先群体内及跨祖先群体中均持续优于最先进的PRS方法。
+4、该框架可将新开发的PRS模型与现有模型无缝整合，为未来PRS开发与应用提供可扩展的通用解决方案。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02844-z' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-17</span>
+</div>
+<div class="title">Integrated QTL mapping and CRISPR screening in pooled iPSC-derived microglia reveals genetic drivers of neurodegenerative risk</div>
+<div class="authors"><span class="authors-label">作者</span>Perez-Alcantara, Marta; Washer, Sam J.; Chen, Yixi; Steer, Juliette; Gonzalez-Padilla, Daianna; McWilliam, Joe; Willé, David; Panousis, Nikolaos; Kolberg, Peep; Navarro-Guerrero, Elena; Alasoo, Kaur; Hall-Roberts, Hazel; Williams, Julie; Cowley, Sally A.; Trynka, Gosia; Bassett, Andrew R.</div>
+<div class="meta">nature.com · 相关度 6 · QTL-eQTL与CRISPR筛选整合框架可用于作物变异-基因-表型连锁解析。</div>
+<div class='summary'>标题：整合QTL定位与CRISPR筛选在混合iPSC来源小胶质细胞中揭示神经退行性风险的遗传驱动因素
+
+摘要：越来越多的证据表明小胶质细胞参与神经退行性变，但这些细胞难以获取，阻碍了将疾病相关遗传变异与靶基因及细胞表型联系起来。我们将261株人诱导多能干细胞系在混合池中分化为小胶质细胞样（iMGL）细胞，并获取表型（分化、吞噬和迁移）和单细胞转录组读数。对有害变异进行负荷分析，检测到36个影响小胶质细胞表型的基因。表达数量性状位点（eQTL）分析在四项神经退行性疾病全基因组关联研究中鉴定出7,121个eQTL相关基因和79个共定位，其中一半此前因果证据有限。整合eQTL与表型关联，突出了疾病相关变异的作用，包括LRRK2和TREM2通过小胶质细胞吞噬作用发挥作用。一项耦合的CRISPR筛选鉴定了TREM2在吞噬作用中的作用，并强调细胞类型在表型效应方向性中的重要性。通过将变异效应置于不同炎症状态下的iMGL背景中，我们为解释神经退行性疾病风险位点的功能提供了一个综合框架。
+
+核心：
+1、将261株人诱导多能干细胞系在混合池中分化为iMGL细胞，并联合表型与单细胞转录组读数。
+2、有害变异负荷分析检测到36个影响小胶质细胞表型的基因。
+3、eQTL分析鉴定出7,121个eQTL相关基因及四项神经退行性疾病GWAS中的79个共定位，其中一半此前因果证据有限；整合分析提示LRRK2和TREM2通过小胶质细胞吞噬作用发挥作用。
+4、耦合CRISPR筛选鉴定TREM2在吞噬作用中的作用，并强调细胞类型对表型效应方向性的重要性；不同炎症状态下的iMGL背景为解释风险位点功能提供框架。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02843-0' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-17</span>
+</div>
+<div class="title">Evolutionary lineage-specific and heterochromatin-independent repression of transposon-derived sequences</div>
+<div class="authors"><span class="authors-label">作者</span>Matsushima, Wayo; Duc, Julien; Sheppard, Shaoline; Pulver, Cyril; Grun, Delphine; Raclot, Charlène; Forey, Romain; Offner, Sandra; Planet, Evarist; Trono, Didier</div>
+<div class="meta">nature.com · 相关度 5 · 转座子衍生序列的谱系特异抑制机制为作物转座子调控和表观基因组研究提供概念借鉴。</div>
+<div class='summary'>标题：转座子衍生序列的进化谱系特异性且不依赖异染色质的抑制
+
+摘要：至少四分之一的基因调控序列来源于转座元件（TEs）。它们快速的进化更替推动了物种特异性调控网络的创新，但其活性必须受到严格控制，以维持更广泛基因调控程序的完整性。尽管这部分通过基于异染色质的抑制实现，尤其是在四足动物中由含KRAB结构域的锌指蛋白（KZFPs）介导，但TEs的调控图景仍有待全面表征。在此，我们发现含SCAN结构域的锌指蛋白（SZFPs）最初是通过KZFP基因捕获编码逆转录病毒衣壳的序列而产生的，它们在羊膜动物中以谱系特异性方式扩展了基因库并使其DNA识别特异性多样化。我们对人类SZFP结合位点的全面鉴定显示，它们结合来源于进化年龄相匹配的不同TE亚家族的调控元件。在机制上，我们证明SZFP结合位点是不易接近的核小体相关染色质，不伴随异染色质标记H3K9me3或H3K27me3，并且抵抗先锋转录因子如SOX2和POU5F1（也称为OCT4）的开放，以及SWI/SNF介导的增强子相关染色质状态的获得。这些结果揭示了一种快速进化的表观遗传机制，以不依赖异染色质的方式控制谱系特异性TE来源的调控序列。
+
+核心：
+1、至少四分之一基因调控序列来源于TEs，其快速进化更替推动物种特异性调控网络创新，但其活性需严格控制，部分通过异染色质相关机制（如四足动物中的KZFPs）抑制。
+2、SZFPs由KZFP基因捕获逆转录病毒衣壳编码序列起源，并在羊膜动物中以谱系特异性方式扩展基因库、分化DNA识别特异性。
+3、人SZFP结合位点结合进化年龄匹配的不同TE亚家族来源调控元件，为无H3K9me3或H3K27me3的核小体相关不易接近染色质，并抵抗SOX2、POU5F1及SWI/SNF介导的染色质开放。
+4、这些结果揭示一种快速进化、不依赖异染色质的表观遗传机制，控制谱系特异性TE来源调控序列。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02823-4' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Genetics</span>
+<span class="card-date">2026-11-16</span>
+</div>
+<div class="title">High-quality pig pan-genome resources illuminate centromere evolution and enhance genotype–phenotype mapping</div>
+<div class="authors"><span class="authors-label">作者</span>Feng, Yu; Du, Heng; Zhang, Jing; Ma, Yijia; Lu, Shiyu; Ni, Ruinan; Liu, Zhen; Ma, Sijia; An, Zikang; Jin, Wenjiao; Tong, Shifeng; Gao, Zhongcheng; Lu, Jie; Wu, Jianliang; Zhang, Hao; Yin, Zongjun; Bao, Wenbin; Wang, Haifei; Zheng, Xianrui; Li, Bugao; Song, Jiuzhou; Zhou, Sixuan; Zhao, Yaofeng; Zhou, Lei; Zhang, Ran; Liu, Jianfeng</div>
+<div class="meta">nature.com · 相关度 9 · 猪T2T泛基因组、泛转录/代谢组与图形泛基因组资源策略对作物泛基因组和基因型-表型映射很有参考价值。</div>
+<div class='summary'>标题：高质量猪泛基因组资源阐明着丝粒演化并增强基因型–表型映射
+
+摘要：猪是重要的农业资源和有价值的生物医学模型，因此需要一个高质量的泛基因组来全面捕获基因组多样性。在此，我们提出了一个广泛的基因组和表型资源，包括3个端粒到端粒（T2T）基因组和16个高质量组装。该资源使得能够构建猪泛转录组和泛代谢组，从而增强基因型–表型映射。利用12个Y染色体组装，我们在碱基对分辨率上解析了着丝粒重定位，确立着丝粒作为独特的演化标记。对着丝粒三维基因组架构的重建揭示了它们作为集中染色质相互作用的结构支架的作用。我们鉴定出eEF1A1——一个始终位于1号染色体着丝粒附近、具有转录活性的基因——作为核型变异的候选热点。从泛结构变异图谱中，我们确定AKR1B1是缺氧适应的关键基因。此外，基于T2T基因组构建的图泛基因组改善了遗传力捕获。总之，这项工作为着丝粒演化、适应性遗传学和精准育种研究提供了基础。
+
+核心：
+1、构建了包含3个T2T基因组和16个高质量组装的猪基因组与表型资源，并据此构建泛转录组和泛代谢组，增强基因型–表型映射。
+2、利用12个Y染色体组装在碱基对分辨率解析着丝粒重定位，确立着丝粒为独特演化标记，并揭示其作为集中染色质相互作用的结构支架。
+3、鉴定eEF1A1为1号染色体着丝粒附近的核型变异候选热点，并从泛结构变异图谱确定AKR1B1为缺氧适应关键基因。
+4、基于T2T基因组的图泛基因组改善了遗传力捕获，为着丝粒演化、适应性遗传学和精准育种研究提供基础。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41588-026-02829-y' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+<section class='journal' id='Nature_Plants'><h2>Nature Plants</h2>
+<div class='trends'>近期趋势：植物基因调控正从静态遗传改造转向环境响应、可编程的纳米-生物界面精准操控。
+
+- 纳米载体与核酸开关把温度信号转为剂量化基因表达，宜用于作物抗逆基因快速筛选。
+- 叶面喷施无创递送miRNA，绕开稳定转化瓶颈，加速水稻等作物性状验证。
+- 以解链温度编程阈值的思路可拓展至pH、光、代谢物响应，构建多信号逻辑调控。
+- 跨物种多基因可调平台适合在玉米、小麦等主粮作物平行验证，缩短室内到田间周期。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Nature Plants</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants</div>
+<div class="authors"><span class="authors-label">作者</span>Du, Qian; Zhang, Weiqun; Li, Liang; Cui, Bo; Gao, Fei; Zhao, Xiang; Cui, Haixin; Wang, Yan; Gu, Xiaofeng; Zeng, Zhanghua</div>
+<div class="meta">nature.com · 相关度 9 · 该研究开发了可编程温度响应型纳米递送系统，在拟南芥和水稻中实现miRNA基因调控，并支持叶面喷施、多基因和跨物种应用，对作物基因功能验证与精准调控育种具有明显启发。</div>
+<div class='summary'>标题：热力学编程的纳米递送系统实现植物中温度编码的microRNA基因调控
+
+摘要：快速而短暂的温度波动日益超出内源性基因调控响应，对植物生长构成挑战。在此，我们展示一种热力学编程的、基于金纳米棒的纳米递送平台，可将温度信号转化为拟南芥和水稻中microRNA的序列特异性激活。所连接的双链microRNA在通过核酸双链解链编程的热阈值之前保持生物惰性。在该阈值下，双链解离释放成熟的microRNA引导链，以供装载到RNA诱导沉默复合物中，从而导致靶基因的持续抑制和可预测的表型变化。激活温度和由此产生的表型均可调节，从而实现多基因和跨物种调控。因此，这种环境响应型纳米-生物界面将温度变化转化为受控的分子响应，而不是作为被动的递送载体。通过简单、无创的叶面喷施实现高效递送，从而在无组织损伤的完整植物中实现基因调控。我们的工作建立了一个用于温度响应性控制植物性状的可编程框架。
+
+核心：
+1. 基于金纳米棒的热力学编程纳米递送平台可将温度信号转化为拟南芥和水稻中序列特异性的microRNA激活。
+2. 所连接的双链microRNA在由核酸双链解链编程的热阈值前保持生物惰性；达到阈值后双链解离，释放成熟microRNA引导链装载至RNA诱导沉默复合物，导致靶基因持续抑制和可预测的表型变化。
+3. 激活温度和表型均可调节，实现多基因和跨物种调控；并通过简单、无创的叶面喷施实现完整植物中的高效递送且无组织损伤。
+4. 该环境响应型纳米-生物界面将温度变化转化为受控分子响应而非被动递送载体，建立了温度响应性控制植物性状的可编程框架。</div>
+<div class='link-row'><a href='https://www.nature.com/articles/s41477-026-02472-9' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+<section class='journal' id='Cell'><h2>Cell</h2>
+<div class='trends'>近期研究正以深度群体基因组、单细胞空间多组学和可编程基因组工具，系统解析稀有变异、非编码调控与核糖核酸结构的功能后果。
+
+- 借鉴玉米深度测序，构建作物稀有变异图谱，分层估计遗传贡献并挖掘适应选择位点。
+- 用单细胞空间转录组与表观基因组解析作物发育，注释细胞特异增强子和非编码变异。
+- 以基因组书写和基因激活验证转座子及内含子插入对转录延伸和农艺性状的影响。
+- 解析核糖核酸折叠与凝聚体分配对胁迫下稳定性及翻译的影响，指导抗逆设计。
+- 建立跨物种多组学整合和序列到功能预测模型，辅助调控元件与载体靶向设计。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-25</span>
+</div>
+<div class="title">Genome writing reveals SVA retrotransposon consequences in X-linked dystonia-parkinsonism.</div>
+<div class="authors"><span class="authors-label">作者</span>Weimin Zhang; Yu Zhao; Priya Prakash; Heather Appleby; Kelly Barriball; Simona Capponi; Qingwen Jiang; Aleksandra M Wudzinska; Jordan R Westerdahl; Alan Mejia Maza; Kathryn Mangiameli; Christine A Vaine; Gwen Ellis; Neha Rahman; Stefan Markovic; Orin Mishkit; Kerry C Limberg; Matthew T Maurano; Youssef Z Wadghiri; Sang Y Kim; Vanessa C Wheeler; H T Marc Timmers; D Cristopher Bragg; Shane A Liddelow; Ran Brosh; Jef D Boeke</div>
+<div class="meta">pubmed · 相关度 8 · 基因组写入实现大片段等位替换并结合CRISPRa验证转座子功能，可迁移到作物大片段变异和基因调控解析。</div>
+<div class='summary'>标题：基因组书写揭示SVA逆转录转座子在X连锁肌张力障碍-帕金森综合征中的后果。
+
+摘要：人类逆转录转座子插入常与疾病相关。对于神经退行性X连锁肌张力障碍-帕金森综合征（XDP），一个人类特异性SINE-VNTR-Alu（SVA）F亚家族逆转录转座子被插入到TAF1基因的第32号内含子中。在此，我们用相应的78-kb XDP患者来源TAF1等位基因对小鼠Taf1等位基因的一部分进行了基因组重写。在小鼠胚胎干细胞（mESCs）中，内含子SVA的存在——而非杂合基因结构——降低了hyTAF1（杂合TAF1 mRNA）水平。这导致启动子中富含TATA盒的基因转录下调，并触发细胞凋亡。染色质和转录组分析显示，内含子SVA被活跃转录，形成可能阻碍转录延伸的屏障。在小鼠中，神经元谱系TAF1人源化导致雄性后代在2个月内死亡。XDP雄性小鼠出现以纹状体为中心的严重萎缩——这与XDP患者受累的脑区相同。最后，CRISPRa介导的hyTAF1激活恢复了mESC活力，提示增强TAF1转录可能是一种治疗策略。
+
+核心：
+1、研究将小鼠Taf1等位基因的一部分基因组重写为对应的78-kb XDP患者来源TAF1等位基因；在mESCs中，内含子SVA而非杂合基因结构降低hyTAF1水平，导致启动子富含TATA盒的基因转录下调和凋亡。
+2、染色质与转录组分析显示，内含子SVA被活跃转录，并形成可能阻碍转录延伸的屏障。
+3、小鼠神经元谱系TAF1人源化导致雄性后代2个月内死亡，XDP雄性小鼠出现以纹状体为中心的严重萎缩，该脑区与XDP患者受累脑区相同。
+4、CRISPRa介导的hyTAF1激活恢复mESC活力，提示增强TAF1转录可能是一种治疗策略。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.07.057' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-23</span>
+</div>
+<div class="title">Fate patterns self-organize through the coupling of structures across cell and supracellular levels of organization.</div>
+<div class="authors"><span class="authors-label">作者</span>Clint S Ko; Ruonan Chen; Nina T Magid; Katharine Courtemanche; Pearson W Miller; Alan R Rodrigues; Amy E Shyer</div>
+<div class="meta">pubmed · 相关度 7 · 空间组学与细胞-超细胞结构耦合决定组织命运，可启发作物器官发生、细胞命运和空间转录组研究。</div>
+<div class='summary'>标题：命运模式通过跨细胞与超细胞组织层次的结构耦合而自组织。
+
+摘要：细胞状态模式如何在一个组织场中涌现，是一个基本问题；空间组学工具将分子状态映射到组织结构上，使这一问题重新受到关注。在此，我们研究一片肢体祖细胞间充质如何转变为彼此相邻但不同的软骨和软组织区室。我们发现，间充质组织场通过细胞与超细胞结构之间的共同构成关系来自组织其自身分化，这些关系分别产生基于细胞-细胞外基质（ECM）或基于细胞-细胞的超细胞线索，从而分别引导软骨或软组织的细胞命运改变。在组织层面，内在产生的超细胞结构中的分叉引导组织区室大小的特化。我们发现，邻近上皮组织分泌的Wnt通过作为细胞-超细胞结构耦合的调节因子，影响间充质细胞命运和模式化。综上，我们的结果揭示了间充质自组织如何与上皮信号相互作用，从而稳健地实现一个启动骨骼的组织区室化过程。
+
+核心：
+1. 肢体祖细胞间充质组织场通过细胞与超细胞结构之间的共同构成关系自组织其分化。
+2. 细胞-ECM或细胞-细胞来源的超细胞线索分别引导软骨或软组织细胞命运改变。
+3. 组织层面上，内在产生的超细胞结构的分叉引导组织区室大小的特化。
+4. 邻近上皮分泌的Wnt作为细胞-超细胞结构耦合的调节因子影响间充质细胞命运与模式化；间充质自组织与上皮信号互作稳健实现启动骨骼的组织区室化。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.003' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-19</span>
+</div>
+<div class="title">RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates.</div>
+<div class="authors"><span class="authors-label">作者</span>Jingru Fang; Dylan C Lam; Clarence K Mah; Reika Watanabe; Hailey M Tanner; Troy Comi; Yuan Cai; Cheng-Yi Chen; Aartjan J W Te Velthuis; Clifford P Brangwynne; Gene W Yeo; Erica Ollmann Saphire</div>
+<div class="meta">pubmed · 相关度 7 · MERFISH亚细胞转录组结合RNA结构解析凝聚体分配，可启发作物RNA调控、亚细胞定位和逆境响应研究。</div>
+<div class='summary'>标题：RNA折叠驱动埃博拉病毒凝聚体中宿主mRNA的物种依赖性分配
+
+摘要：RNA病毒在宿主细胞中形成无膜凝聚体以驱动复制，但这些区室是否调控宿主RNA仍不清楚。我们利用基于多重误差稳健荧光原位杂交（MERFISH）的亚细胞转录组学，量化了基础状态和干扰素（IFN）刺激状态下细胞mRNA被招募进入埃博拉病毒凝聚体的情况。我们发现，在基础状态下，编码区折叠程度极低的细胞RNA被选择性招募。然而，在IFN刺激下，具有结构化3&#x27;非翻译区（3&#x27; UTR）的干扰素刺激基因（ISG）在病毒凝聚体中富集。我们发现，这两种RNA结构特征在病毒基因组中均保守，并支持其在凝聚体中的滞留。与此同时，对于细胞mRNA，我们发现分配进入凝聚体可延长RNA半衰期，并增强而非削弱ISG表达。果蝠不会因RNA病毒而出现严重疾病，其ISG反而具有3&#x27; UTR折叠减少的特征，可能逃避凝聚体隔离，从而实现平衡的抗病毒反应。这种选择性稳定将凝聚体功能与RNA调控联系起来，使其成为病毒—宿主共同进化和疾病发病机制的分子决定因素。
+
+核心：
+1. 基础状态下，埃博拉病毒凝聚体选择性招募编码区折叠程度极低的细胞RNA；IFN刺激下，具有结构化3&#x27; UTR的ISG mRNA在病毒凝聚体中富集。
+2. 这两种RNA结构特征在病毒基因组中保守，并支持病毒基因组滞留于凝聚体。
+3. 细胞mRNA分配进入凝聚体可延长其半衰期，并增强而非削弱ISG表达。
+4. 果蝠的ISG具有3&#x27; UTR折叠减少的特征，可能逃避凝聚体隔离，从而支持平衡的抗病毒反应；该选择性稳定将凝聚体功能与RNA调控联系为病毒—宿主共同进化和疾病发病机制的分子决定因素。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.047' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Deep sequencing of 3,367 maize genomes uncovers substantial contribution of rare variants to agronomic traits.</div>
+<div class="authors"><span class="authors-label">作者</span>Liangliang Huang; Chao Bian; Beibei Xin; Xuecai Zhang; Qiong Lu; Yang Yue; Yingshuang Li; Rong Zeng; Xinxiang Liu; Xingming Fan; Tianyu Wang; Yanbo Wang; Jingsheng Cao; Jianguo Zhang; Jianyu Wu; Zhongwei Lin; Jiuran Zhao; Weidong Cheng; Shibin Gao; Yanhui Chen; Yuncai Lu; Junpin Yang; Wenguo Liu; Zehui Chen; Haiyan Sun; Xiaomin Lu; Jiquan Xue; Shuhua Yang; Qiujie Liu; Jian Chen; Hainan Zhao; Haiming Zhao; Weibin Song; Jinsheng Lai</div>
+<div class="meta">pubmed · 相关度 10 · 3367份玉米自交系深度测序揭示稀有变异对农艺性状的重要贡献，直接启发作物GWAS、基因挖掘与育种利用。</div>
+<div class='summary'>标题：3,367份玉米基因组的深度测序揭示稀有变异对农艺性状的重要贡献
+
+摘要：稀有变异非常丰富，但其对植物农艺性状的全基因组贡献仍不清楚。在此，我们对3,367份多样化的优良玉米自交系进行了深度全基因组测序，发现了7,530万个变异，其中79.2%为稀有变异。总体而言，我们鉴定了10个农艺性状的411个独立关联信号，其中359个可归因于全球稀有变异，且稀有变异的效应大小约为常见变异的2.4倍。按频率分层的基于基因组的限制性最大似然（GREML）分析表明，稀有变异在受强适应选择的性状中捕获了相当大比例的表型方差，这与性状相关变异的等位基因频率从热带玉米中的常见转变为温带玉米中的稀有相一致。作为对传统变异水平全基因组关联研究（GWAS）的补充，基于基因的检验额外鉴定了94个候选基因-性状关联。我们的研究强调稀有变异是玉米复杂农艺性状遗传架构的重要组成部分，并为未来的功能研究和育种提供了急需的资源。
+
+核心：
+1、对3,367份优良玉米自交系进行深度全基因组测序，发现7,530万个变异，其中79.2%为稀有变异。
+2、鉴定出10个农艺性状的411个独立关联信号，其中359个归因于全球稀有变异，稀有变异效应约为常见变异的2.4倍。
+3、频率分层GREML分析显示，稀有变异在受强适应选择的性状中捕获了相当大比例的表型方差，且性状相关变异等位基因频率呈从热带常见到温带稀有的转变。
+4、基于基因的检验补充了GWAS，额外发现94个候选基因-性状关联，表明稀有变异是玉米复杂农艺性状遗传架构的重要组成。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.09.063' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">An integrative single-cell epigenomic atlas annotates the regulatory genome of the adult mouse brain.</div>
+<div class="authors"><span class="authors-label">作者</span>Zhaoning Wang; Songpeng Zu; Ethan J Armand; Timothy H Loe; Jonathan A Rink; Wanying Wu; Yang Xie; Lei Chang; Chenxu Zhu; Nicholas D Johnson; Jasper Lee; Jackson K Willier; Silvia Cho; Stella Cao; Ariana S Barcoma; Nora Emerson; Hanqing Liu; Kangli Wang; Bharath Saravanan; Guojie Zhong; Zane A Gibbs; Xiaomeng Gao; Sunan Xu; David Guo; Zhuowen Tu; Yang E Li; Joseph R Ecker; M Margarita Behrens; Bing Ren</div>
+<div class="meta">pubmed · 相关度 8 · 多组蛋白修饰、转录组、染色质与3D基因组整合并构建深度学习模型，直接启发作物调控基因组注释和非编码变异解析。</div>
+<div class='summary'>标题：一项整合性单细胞表观基因组图谱注释成年小鼠大脑的调控基因组
+
+摘要：组蛋白修饰是驱动哺乳动物大脑显著细胞多样性的细胞类型特异性基因调控程序的基础。在此，我们在来自成年小鼠大脑的250万个细胞核中联合分析了四种组蛋白修饰和转录组。通过将这些数据与染色质可及性、DNA甲基化和三维基因组组织整合，我们构建了一个涵盖100多个脑细胞亚类的统一表观基因组图谱，并在81%的基因组上注释了活跃、预备和抑制性染色质状态。由组合组蛋白修饰标记的活跃染色质状态，比单独的染色质可及性更能提名具有功能支持的候选增强子；而H3K27me3和H3K9me3标记的染色质状态描绘了细胞类型特异性基因抑制的不同模式。最后，这一多模态资源使得开发深度学习模型成为可能，这些模型可从DNA序列预测细胞类型特异性的表观基因组特征和基因表达，为注释大脑调控基因组和解读非编码疾病风险变异提供了全面框架。
+
+核心：
+1、联合分析成年小鼠大脑250万个细胞核中的四种组蛋白修饰和转录组，并整合染色质可及性、DNA甲基化和三维基因组组织，构建了覆盖100多个脑细胞亚类的统一表观基因组图谱。
+2、在81%的基因组上注释了活跃、预备和抑制性染色质状态；组合组蛋白修饰标记的活跃状态比单独的染色质可及性更能识别具有功能支持的候选增强子。
+3、H3K27me3和H3K9me3标记的染色质状态揭示了细胞类型特异性基因抑制的不同模式。
+4、该多模态资源支持开发从DNA序列预测细胞类型特异性表观基因组特征和基因表达的深度学习模型，为注释大脑调控基因组和解读非编码疾病风险变异提供框架。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.022' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Single-cell multimodal atlas reveals regulatory programs in the human brain.</div>
+<div class="authors"><span class="authors-label">作者</span>Yang Xie; Lei Chang; Guojie Zhong; Jonathan A Rink; Cindy Tatiana Báez-Becerra; Ethan Armand; Wubin Ding; Kai Li; Eric Bonne; Hannah S Indralingam; Audrey Lie; Keyi Dong; Timothy Loe; Bohan Huang; Zhaoning Wang; Ariana S Barcoma; Jackson K Willier; Kyle W Knutson; Jiayi Liu; Silvia Cho; Stella Cao; Kaitlyn G Russo; Carissa K Young; Jessica Arzavala; Yareli Sanchez; Aleksandra Bikkina; Natalie Schenker-Ahmed; Joseph Colin Kern; Zoey Zhao; Amit Klein; Jesus Flores; Chu-Yi Tai; Jacqueline Olness; Alexander Monell; Siavash Moghadami; Cesar Barragan; Chumo Chen; William Owens; Wenliang Wang; Carolyn O&#x27;Connor; Michelle Liem; Mikayla V Marrin; Cynthia Rose; Shane N Alt; Nora Emerson; Julia Osteen; Jacinta Lucero; Nathan R Zemke; Daofeng Li; Rebecca D Hodge; Ting Wang; C Dirk Keene; Xiangming Xu; Quan Zhu; Joseph R Ecker; M Margarita Behrens; Bing Ren</div>
+<div class="meta">pubmed · 相关度 8 · 多模态单细胞+空间组学+序列到功能模型，可用于作物细胞类型调控图谱和变异效应预测。</div>
+<div class='summary'>标题：单细胞多模态图谱揭示人脑中的调控程序
+
+摘要：直接测量染色质状态与转录对于理解细胞类型特异性调控程序在成人脑中如何建立和维持至关重要。在此，我们展示了一个大规模单细胞多模态图谱，通过联合分析18个成人脑区的转录组与活跃（H3K27ac）或抑制性（H3K27me3）组蛋白修饰。我们靶向了超过750,000个细胞核，涵盖160种细胞类型，并将这些数据与染色质可及性、DNA甲基化、3D基因组结构和空间转录组整合。该框架解析了超过500,000个候选调控元件的染色质状态，鉴定了增强子-基因连接和调控程序，揭示了Polycomb相关的超长距离接触，并发现了全脑范围的表观基因组异质性。我们进一步开发了一个序列到功能模型，以预测候选神经系统疾病变异的细胞类型特异性效应。最后，跨物种比较分析揭示了活跃调控程序的保守性，但抑制性程序存在差异。总之，本研究提供了一个全面的表观基因组参考，用于解释人类大脑组织和疾病背后的调控原理和表观遗传记忆。
+
+核心：
+1. 研究构建了覆盖18个成人脑区、超过75万个细胞核和160种细胞类型的单细胞多模态图谱，联合分析转录组与H3K27ac/H3K27me3组蛋白修饰，并整合染色质可及性、DNA甲基化、3D基因组结构和空间转录组。
+2. 该框架解析了超过50万个候选调控元件的染色质状态，鉴定了增强子-基因连接和调控程序，揭示了Polycomb相关超长距离接触及全脑表观基因组异质性。
+3. 研究开发了序列到功能模型，用于预测候选神经系统疾病变异的细胞类型特异性效应。
+4. 跨物种比较分析显示活跃调控程序具有保守性，而抑制性程序存在差异。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.08.012' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Common variation of cell abundances and gene expression in the human striatum.</div>
+<div class="authors"><span class="authors-label">作者</span>Steven C Burger; James Nemesh; Olivia Yoo; Ezra Muratoglu; Charles Vanderburg; Jiayi Yuan; Khalid Shakir; Curtis J Mello; Haoyuan Gao; Nirmala A Rayan; Emily Finn; Julianna Milidantri; Abir Mohsin; Kathleen Kim; Sadie Drouin; Nikita Budnik; Melissa Goldman; Stanislav Bratchikov; Haley Fritch; Giulio Genovese; Marina Hogan; Olivia Catalini; Seva Kashin; Nicole Rockweiler; Alec Wysoker; Lauren Macaisa; Lucas Reese; Katelyn Flowers; Andrew W Kraft; Stephen J Fleming; Madelynn Coe; Riyaan Gunaratne; Liv Spina; Geneva Fischer; Catherine Crombie; Nolan Kamitaki; Evan Z Macosko; Kiku Ichihara; Steven A McCarroll</div>
+<div class="meta">pubmed · 相关度 8 · 大规模单核eQTL/细胞丰度变异分析，直接启发作物单细胞eQTL与细胞类型特异GWAS整合。</div>
+<div class='summary'>标题：人类纹状体细胞丰度与基因表达的常见变异
+
+摘要：人类大脑个体间变异的细胞和分子基础尚未被理解，尤其是在新皮层之外。在此，我们基于对来自178名成年脑供体的390万个细胞核的单核RNA测序（snRNA-seq）分析，描述了纹状体和前额叶皮层中的细胞和基因表达变异。在任一个脑区中星形胶质细胞、小胶质细胞或少突胶质前体细胞（OPC）较多的人，倾向于在所有采样的灰质区域都具有这一特征。在30—80岁期间，皮层和纹状体中的OPC比例下降了40%。与年龄相关的基因表达变化在不同细胞类型之间差异很大。根据RNA表达模式预测供体年龄，跨细胞类型的中位绝对误差为6.6年。常见遗传变异与近10,000个基因的表达相关；这些效应大多具有细胞类型特异性，并能区分纹状体神经元与皮层神经元。这些开放获取数据为未来研究人脑变异和易感性提供了基础。
+
+核心：
+1. 基于178名成年脑供体390万个细胞核的snRNA-seq，研究描述了纹状体和前额叶皮层的细胞及基因表达变异。
+2. 任一脑区中星形胶质细胞、小胶质细胞或OPC较多者，倾向于在所有采样灰质区域均较多；皮层和纹状体OPC比例在30—80岁间下降40%。
+3. 年龄相关基因表达变化在不同细胞类型间差异显著；跨细胞类型由RNA表达模式预测供体年龄的中位绝对误差为6.6年。
+4. 常见遗传变异与近10,000个基因表达相关，效应多为细胞类型特异性，并可区分纹状体与皮层神经元。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.026' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Single-cell analysis of chromatin state and transcriptome in the human basal ganglia.</div>
+<div class="authors"><span class="authors-label">作者</span>Lei Chang; Kai Li; Yang Xie; Guojie Zhong; Jonathan A Rink; Cindy Tatiana Báez-Becerra; Audrey Lie; Hannah S Indralingam; Timothy Loe; Keyi Dong; Xiaomeng Gao; Zhaoning Wang; Songpeng Zu; Joseph Colin Kern; Zoey Zhao; Eric Boone; Jesus Flores; Alexander Monell; Jacqueline Olness; Cesar Barragan; Emma Osgood; William Owens; Natalie Schenker-Ahmed; Wenjin Zhang; Di Liu; Ariana S Barcoma; Jackson K Willier; Kyle W Knutson; Kaitlyn G Russo; Jiayi Liu; Silvia Cho; Jessica Arzavala; Carissa K Young; Guha V Sundaram; Austin C Manning; Yareli Sanchez; Aleksandra Bikkina; Jillian V Berry; Carolyn O&#x27;Connor; Michelle Liem; Mikayla V Marrin; Cynthia Rose; Shane N Alt; Chenxu Zhu; Nathan R Zemke; Wubin Ding; Amit Klein; Yuanyuan Fu; Nelson Johansen; Trygve E Bakken; Rebecca D Hodge; C Dirk Keene; Ed S Lein; Daofeng Li; Quan Zhu; Ting Wang; Xiangmin Xu; Joseph R Ecker; M Margarita Behrens; Bing Ren</div>
+<div class="meta">pubmed · 相关度 7 · 单细胞染色质与转录组联合解析顺式调控和GRN，并构建变异效应深度学习模型，适合作物调控基因组研究。</div>
+<div class='summary'>标题：人类基底神经节的染色质状态与转录组的单细胞分析
+
+摘要：基底神经节对运动控制、学习、情绪和奖赏处理至关重要，其功能障碍导致许多神经和精神疾病。在此，我们构建了来自神经典型人类供体的八个基底神经节区域的组蛋白修饰和转录组的单细胞多组学图谱。该图谱解析了活性和抑制性候选顺式调控元件的细胞类型和区域特异性景观，并描绘了支撑细胞身份的基因调控网络。我们发现，同源盒转录因子的组合表达为基底神经节中的神经元细胞身份提供了独特的分子描述符。与匹配的MERFISH空间转录组学整合进一步揭示了表观基因组和转录程序的区域异质性。最后，我们利用该图谱解释与神经精神疾病相关的非编码风险变异，并构建了一个预测基因调控活性和变异效应的深度学习模型。总之，这项工作为理解人类基底神经节的组织、演化和疾病遗传学提供了一个多模态调控框架。
+
+核心：
+1. 构建了覆盖八个基底神经节区域、来自神经典型人类供体的组蛋白修饰和转录组单细胞多组学图谱，并解析细胞类型与区域特异的候选顺式调控元件及基因调控网络。
+2. 发现同源盒转录因子的组合表达可作为基底神经节神经元细胞身份的独特分子描述符。
+3. 与匹配的MERFISH空间转录组学整合，揭示了表观基因组和转录程序的区域异质性。
+4. 利用该图谱解释神经精神疾病相关非编码风险变异，并构建预测基因调控活性和变异效应的深度学习模型。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.09.008' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Multimodal single-cell epigenomic and 3D genome atlas of the human basal ganglia.</div>
+<div class="authors"><span class="authors-label">作者</span>Wubin Ding; Amit Klein; Cindy Tatiana Báez-Becerra; Jonathan A Rink; Anna Bartlett; Ruoxuan Wang; Qiurui Zeng; Rosa Gomez Castanon; Joseph R Nery; Emma Osgood; William Owens; Alaina Petrella; Chumo Chen; Andrea Saldaña Acerbo; Ariana S Barcoma; Jiayi Liu; Kaitlyn G Russo; Kyle W Knutson; Carissa K Young; Jackson K Willier; Cesar Barragan; Jessica Arzavala; Silvia Cho; Jordan Altshul; Derek Chan; Eshaan Soma; Jammy Luo; Manya Jain; Sarah Velazquez; Guha V Sundaram; Austin C Manning; Yareli Sanchez; Aleksandra Bikkina; Yuanyuan Fu; Kaushik Komandur; Ethan Doan; Shuai Fu; Carolyn O&#x27;Connor; Michelle Liem; Mikayla V Marrin; Cynthia Rose; Shane N Alt; Jillian Berry; Joseph Colin Kern; Eric Boone; Wei Tian; Huamin Chen; Yang Xie; Yue Wu; Manoj Hariharan; Kai Li; Lei Chang; Nelson Johansen; Wenjin Zhang; Zoey Zhao; Jesus Flores; Chu-Yi Tai; Jacqueline Olness; Natalie Schenker-Ahmed; Xiao-Ping Liu; Quan Zhu; Brian E Kalmbach; Rebecca D Hodge; Trygve E Bakken; Ed S Lein; Daofeng Li; Ting Wang; Xiangmin Xu; Bing Ren; Maria Margarita Behrens; Joseph R Ecker</div>
+<div class="meta">pubmed · 相关度 7 · 单细胞DNA甲基化、3D基因组与多模态整合及增强子-启动子预测，对作物表观组和GRN解析有方法启发。</div>
+<div class='summary'>标题：人类基底节的多模态单细胞表观基因组与三维基因组图谱。
+
+摘要：基底节（BG）是运动控制、奖赏处理以及许多神经和精神疾病的基础，但人类 BG 的细胞类型分辨表观基因组和三维基因组图谱仍然有限。在此，我们展示了一个多模态单细胞图谱，包含来自八个亚区的 DNA 甲基化（261,331 个细胞核）和三维染色质构象（229,286 个细胞核），在 BG 共识分类体系下协调统一，并与多个调控层面的匹配数据整合。我们鉴定了跨细胞类型的数百万个差异甲基化区域，这些区域富集不同的转录因子基序，并将其与疾病相关遗传力关联。我们表征了 POU6F2+ STR D2 SMYD2-HTR7 棘状投射神经元（SPN）亚型，其在多个模态中具有一致特征，并揭示了区域特异性甲基化和接触梯度。整合基因调控网络（GRN）预测细胞类型分辨的增强子-启动子互作，为 SNCA 处帕金森病（PD）风险变异提名候选调控机制。最后，多重误差稳健荧光原位杂交（MERFISH）分析结合跨物种 Patch-seq 鉴定了一个神经元亚型 STR FS PTHLH-PVALB GABA，其在纹状体基质-纹状体小体（MS）边界具有电生理差异。
+
+核心：
+1. 构建了人类基底节多模态单细胞图谱，涵盖八个亚区的 DNA 甲基化（261,331 个细胞核）和三维染色质构象（229,286 个细胞核），在 BG 共识分类体系下统一并整合多个调控层面匹配数据。
+2. 鉴定跨细胞类型的数百万差异甲基化区域，富集不同转录因子基序并与疾病相关遗传力关联，同时表征 POU6F2+ STR D2 SMYD2-HTR7 SPN 亚型及区域特异性甲基化和接触梯度。
+3. 整合 GRN 预测细胞类型分辨的增强子-启动子互作，为 SNCA 处 PD 风险变异提名候选调控机制。
+4. MERFISH 结合跨物种 Patch-seq 鉴定 STR FS PTHLH-PVALB GABA 神经元亚型，其在纹状体 MS 边界具有电生理差异。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.019' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Cross-species multiomic atlas of the primate basal ganglia.</div>
+<div class="authors"><span class="authors-label">作者</span>Nelson J Johansen; Yuanyuan Fu; Matthew Schmitz; Alma Dubuc; Niklas Kempynck; Morgan Wirthlin; Aaron D Garcia; Madeleine Hewitt; Meghan A Turner; Stephanie C Seeman; Brian Long; Xiao-Ping Liu; Agata Budzillo; Shu Dan; Michael DeBerardine; Inkar Kapen; Anna Marie Yanny; Wubin Ding; Alida Avola; Samuel T Barlow; Darren Bertagnolli; Ashwin Bhandiwad; Victor Eduardo Nieto Caballero; Lakme Caceres; Tamara Casper; Anish Bhaswanth Chakka; Rushil Chakrabarty; Michael Clark; Scott Daniel; Jeroen Eggermont; Rebecca Ferrer; Leon French; Jessica Gloe; Jeff Goldy; Nathan Guilford; Junitta Guzman; Daniel Hirschstein; Windy Ho; Katelyn James; Danielle Lynne Jones; Matthew Jungert; Madhav Kannan; Kasia Z Kedzierska; Thomas Kroes; Mckaila Leytze; Arena Manning; Rachel McCue; Chris Morrison; Beagan Nguy; Sven Otto; Nick Pena; Trangthanh Pham; Elliot Phillips; Abhejit Rajagopal; Christine Rimorin; Andrea D Rivera; Dana Rocha; Raymond Sanchez; Geoffrey Schau; Jessica Schembri; Nadiya V Shapovalova; Jamie Sherman; Julian Thijssen; Michael Tieu; Amy Torkelson; Alex Tran; Alexander Vieth; Yongqi Wang; Dan Yuan; Jennie Close; Tanya L Daigle; Rachel Dalley; Nick Dee; Song-Lin Ding; Elysha Fiabane; Nathan Gouwens; Grace Huynh; Brian R Lee; Boaz P Levi; Delissa McMillen; Jeremy A Miller; Tyler Mollenkopf; Lydia Ng; Patrick L Ray; Cassandra Sobieski; Staci A Sorensen; Zizhen Yao; Faraz Yazdani; Winrich Freiwald; Joseph R Ecker; Boudewijn Lelieveldt; Brian Kalmbach; C Dirk Keene; Jesse Gillis; David Osumi-Sutherland; Jonathan T Ting; Hongkui Zeng; Kimberly Smith; Fenna M Krienen; Rebecca D Hodge; Ed S Lein; Trygve E Bakken</div>
+<div class="meta">pubmed · 相关度 7 · 跨物种多组学细胞图谱与顺式调控语法，启发作物比较基因组、保守调控元件和细胞类型注释。</div>
+<div class='summary'>标题：灵长类基底节的跨物种多组学图谱
+
+摘要：基底节（BG）是保守的脑区，对运动控制、学习、情绪和认知至关重要，并与神经和精神疾病相关，但目前尚缺乏统一的跨物种 BG 细胞类型分类体系。我们提出了一份多组学共识图谱，涵盖来自人、猕猴和狨猴的 180 万个细胞核，覆盖八个 BG 结构，整合了基因表达、开放染色质和空间图谱。跨物种比对，以及将图谱与小鼠和人类全脑图谱进行比对，鉴定出 61 种在 7600 万年间保守的同源细胞类型。背—腹侧空间身份比 D1/D2 受体身份或纹状体小体/基质身份更为保守，并且纹状体（STR）中的 D2 SMYD2-HTR7 棘状投射神经元具有独特的分子、电生理和形态特征。顺式调控分析揭示了保守的序列语法；这些语法编码细胞身份，并可为病毒靶向提供依据。细胞类型分辨的定位将精神疾病和神经退行性疾病风险定位到特定的 BG 细胞群体。这项工作为 BG 的演化、功能和疾病研究提供了基础性资源。
+
+核心：
+1、本研究构建了覆盖人、猕猴和狨猴八个基底节结构、共 180 万个细胞核的多组学共识图谱，整合了基因表达、开放染色质与空间信息。
+2、跨物种比对，以及与小鼠和人类全脑图谱的比对，鉴定出 61 种在 7600 万年间保守的同源细胞类型。
+3、背—腹侧空间身份比 D1/D2 受体身份或纹状体小体/基质身份更保守；纹状体 D2 SMYD2-HTR7 棘状投射神经元具有独特的分子、电生理和形态特征。
+4、顺式调控分析揭示出编码细胞身份的保守序列语法，并可为病毒靶向提供依据；细胞类型分辨的定位将精神疾病与神经退行性疾病风险定位到特定 BG 细胞群体。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.012' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia.</div>
+<div class="authors"><span class="authors-label">作者</span>Matthew G Heffel; Heng Xu; Oier Pastor-Alonso; Xinzhe Li; Mohammad S Baig; Rayyan Irfan Ghoor; Runjia Li; Colin Kern; Joonho Kum; Yi Zhang; Jon Paino; Gaurav Singh Rathore; Min Jen Tsai; Chu-Yi Tai; Grant Tucker; Zoey Zhao; Angie Hou; Zachary von Behren; Mohini Bhade; Siqian Li; Kadellyn Sandoval; Jessica Scholes; Felicia Codrea; Jeffrey Calimlim; Emma K Liao; Gwyneth Leung; JaeYeon Kim; Alexandra LeFevre; Robert Johnson; Thomas Blanchard; Eleazar Eskin; Jonathan Flint; Jennifer A Cotter; Bogdan Pasaniuc; Bogdan Bintu; Quan Zhu; Eran A Mukamel; Jason Ernst; Mercedes F Paredes; Chongyuan Luo</div>
+<div class="meta">pubmed · 相关度 6 · 单细胞3D多组学与空间转录组解析发育动态，可迁移到作物器官发育和细胞命运研究。</div>
+<div class='summary'>标题：发育中人类基底神经节的单细胞与空间三维多组学图谱。
+
+摘要：人类基底神经节（BG）神经元和抑制性中间神经元起源于神经节隆起（GEs），这是产前腹侧大脑中的瞬时结构。本研究利用单核甲基-3C测序（snm3C-seq）、空间转录组学和单分子染色质+RNA成像，描绘了GEs及GE来源神经元的特化与成熟，并发现GE各亚区存在异质性的时间进程。棘状投射神经元（SPNs）是BG的主要细胞，通过同步的三维表观基因组重塑获得不同亚型，而其他神经元类型的成熟则是非同步的。少突胶质细胞分化涉及婴儿期一种短暂的短程染色质状态，表明先前与终末胶质细胞和神经元命运相关的短程和长程染色质构象也可以是短暂的。在此期间，颞叶皮层在表观基因组上比其他皮层区域成熟得更快。最后，SPNs中富集了神经精神疾病的遗传风险。我们的研究拓展了关于人类大脑发育过程中独特三维表观基因组动力学的发现。
+
+核心：
+1. 研究利用snm3C-seq、空间转录组学和单分子染色质+RNA成像，刻画GEs及GE来源神经元的特化与成熟，并发现GE各亚区时间进程存在异质性。
+2. BG主要细胞SPNs通过同步的三维表观基因组重塑获得不同亚型，与其他神经元类型的非同步成熟形成对比。
+3. 少突胶质细胞分化在婴儿期涉及短暂的短程染色质状态，提示与终末胶质细胞和神经元命运相关的短程与长程染色质构象也可短暂存在；颞叶皮层表观基因组成熟快于其他皮层区域。
+4. SPNs中富集神经精神疾病的遗传风险，研究拓展了人脑发育中独特三维表观基因组动力学的发现。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.008' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Spatial and regulatory organization of cell identity across the primate subcortex.</div>
+<div class="authors"><span class="authors-label">作者</span>Shu Dan; Meghan A Turner; Michael DeBerardine; Lakme Caceres; Victor E Nieto-Caballero; Jessica Schembri; Kirsten Levandowski; Christopher Cardenas; Ning Wang; Chang Li; Soumyadeep Basu; Hongyu Zheng; Xinhao Liu; Thomas Höllt; Jessica Feliciano; Qiangge Zhang; Reilly Nakamoto; Delissa A McMillen; Naomi Martin; Nasmil Valera Cuevas; Paul Olsen; Josh Nagra; Jazmin Campos; Marshall M VanNess; Jack Waters; Shea Ransford; Zoe Juneau; Sam Hastings; Stuard Barta; Augustin Ruiz; Jeanelle Ariza; Benjamin J Raphael; Hongkui Zeng; Ed S Lein; Boudewijn Lelieveldt; Guoping Feng; Brian Long; Fenna M Krienen</div>
+<div class="meta">pubmed · 相关度 6 · 空间转录组与染色质可及性跨物种图谱揭示空间梯度调控，可启发作物空间调控图谱构建。</div>
+<div class='summary'>标题：灵长类皮层下细胞身份的空间与调控组织
+
+摘要：哺乳动物脑细胞身份由内在因素和外部环境塑造。我们展示了一个空间分辨的转录组与基因调控图谱，涵盖一种灵长类——普通狨猴——所有皮层下区域的细胞类型。密集采样和跨物种整合揭示了空间上精确的神经元组装，包括复杂中脑和间脑结构中的组装。染色质可及性与转录身份在皮层下结构内部和结构之间均受到空间调谐；海马亚区内的空间梯度由梯度表达的转录因子通过梯度增强子协调。灵长类扩张的丘脑γ-氨基丁酸（GABA能）群体与保守的中脑群体共享转录与调控语法，反映了与啮齿类相比的演化适应。跨细胞类型的相似区域表达可由不同的调控架构产生，正如在端脑星形胶质细胞和神经元中观察到的那样。相反，远隔的细胞类型尽管身份不同，也可共享调控程序：纹状体GABA能棘状投射神经元和端脑谷氨酸能神经元尽管谱系、区域和神经递质身份不同，仍共享一个突触后调控程序。
+
+核心：
+1、构建了普通狨猴所有皮层下区域细胞类型的空间分辨转录组与基因调控图谱，密集采样和跨物种整合揭示空间精确的神经元组装。
+2、染色质可及性和转录身份在皮层下结构内及结构间呈空间调谐，海马亚区空间梯度由梯度转录因子经梯度增强子协调。
+3、灵长类扩张的丘脑GABA能群体与保守中脑群体共享转录和调控语法，提示相对啮齿类的演化适应。
+4、相似区域表达可由不同调控架构产生，远隔细胞类型也可共享调控程序，如纹状体GABA能棘状投射神经元与端脑谷氨酸能神经元共享突触后调控程序。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.007' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Multiscale spatial atlas of human basal ganglia cell types and communities.</div>
+<div class="authors"><span class="authors-label">作者</span>Bereket Tesfay Berackey; Zhiqun Tan; Ginny Wu; Sujan C Das; Ren Li; Benjamin Esser; Qiao Ye; Mahsa Nafisi; Samuel S Park; Pedro Adolfo Sequeira Mendieta; Jillian Berry; Firoza Mamdani; Quan Zhu; Todd C Holmes; Daofeng Li; Ting Wang; M Margarita Behrens; Bing Ren; Joseph R Ecker; Bogdan Bintu; Xiangmin Xu</div>
+<div class="meta">pubmed · 相关度 6 · 高分辨率空间转录组与细胞社区分析，可迁移到作物组织空间图谱和细胞邻域互作研究。</div>
+<div class='summary'>标题：人类基底神经节细胞类型与细胞群落的多尺度空间图谱。
+
+摘要：人类基底神经节由功能多样的核团组成，但其细胞类型组成和空间组织尚未得到全面解析。我们通过整合多重抗误差荧光原位杂交（MERFISH）+和时空增强分辨率组学测序（Stereo-seq），在四名神经典型供者中构建了多区域、亚细胞分辨率的空间转录组图谱。这些数据集分析了尾状核、壳核、伏隔核和苍白球中约790万个细胞，解析出60种转录上不同的细胞类型。我们识别出棘状投射神经元和非神经元群体的区域选择性分子与空间多样化。亚细胞RNA定位捕获胞体大小和投射推断特征，反映直接和间接通路拓扑。细胞群落分析揭示星形胶质细胞和少突胶质细胞亚群富集于纹状体小体-基质边界，而灵长类扩张的中间神经元局限于基质区域。跨物种比较揭示保守和物种特异的组织，包括同源的纹状体小体-基质结构和保守的从背外侧到腹内侧的转录梯度。总之，这一多厘米尺度的人类基底神经节图谱在多个尺度上连接了细胞类型、空间结构和亚细胞转录本拓扑。
+
+核心：
+1. 在四名神经典型供者中构建多区域、亚细胞分辨率空间转录组图谱，覆盖尾状核、壳核、伏隔核和苍白球约790万个细胞，解析出60种转录上不同的细胞类型。
+2. 识别出棘状投射神经元和非神经元群体的区域选择性分子与空间多样化，亚细胞RNA定位反映直接和间接通路拓扑。
+3. 细胞群落分析显示星形胶质细胞和少突胶质细胞亚群富集于纹状体小体-基质边界，灵长类扩张的中间神经元局限于基质区域。
+4. 跨物种比较揭示保守和物种特异的组织，包括同源的纹状体小体-基质结构和保守的背外侧至腹内侧转录梯度。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.09.027' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Mesoscale molecular architecture of the striatum across cell types and adult aging.</div>
+<div class="authors"><span class="authors-label">作者</span>Andrew W Kraft; Matthew Lee; Haoyuan Gao; Abir Mohsin; Nirmala A Rayan; Alyssa J Lawler; Garam Kim; Julianna Milidantri; Charles Vanderburg; Karol Balderrama; Naeem Nadaf; Vipin Kumar; Katelyn Flowers; Emily Finn; Matthew Shabet; Ezra Muratoglu; Olivia Yoo; Khalid Shakir; James Nemesh; Steven C Burger; Sadie Drouin; Olivia Catalini; Mukund Raj; Nikita Budnik; Lucas Reese; Steven A McCarroll; Kiku Ichihara; Evan Z Macosko</div>
+<div class="meta">pubmed · 相关度 6 · Slide-tags空间组学结合跨物种和队列映射，可借鉴作物空间分区与基因型-表型细胞图谱构建。</div>
+<div class='summary'>标题：跨细胞类型和成年衰老的纹状体中尺度分子架构
+
+摘要：人类纹状体调控多样的运动、认知和情感行为，却缺乏脑内其他部位用以界定功能区域的明显细胞构筑边界。我们使用 Slide-tags 单核空间转录组学，对来自 19 名死后供体的 110 万个细胞进行了分析，以揭示纹状体的空间组织。这些数据揭示纹状体一致地细分为六个区，每个区由分子上不同的棘状投射神经元（SPN）群体定义，并具有空间协调的神经元—星形胶质细胞相互作用网络。为确定其结构相关性，我们生成了配套的小鼠空间图谱，识别出四个同源区，这些同源区与全脑传入投射所定义的区域对齐。最后，将分区身份插补到包含 131 名供体的单核 RNA 测序（snRNA-seq）队列后揭示，背侧区表现出最大的年龄相关转录变化，并且定义分区的表达差异随年龄减弱。该资源建立了哺乳动物纹状体保守的中尺度空间框架，将单细胞分子身份与结构连接组学和衰老联系起来。
+
+核心：
+1. 对人类纹状体 19 名供体、110 万个细胞的 Slide-tags 单核空间转录组分析显示，纹状体一致细分为六个由不同 SPN 群体定义的分子分区，并具有空间协调的神经元—星形胶质细胞相互作用网络。
+2. 配套小鼠空间图谱识别出四个同源区，并与全脑传入投射定义的区域对齐。
+3. 将分区身份插补到 131 名供体的 snRNA-seq 队列显示，背侧区年龄相关转录变化最大，定义分区的表达差异随年龄减弱。
+4. 该资源建立了哺乳动物纹状体保守的中尺度空间框架，将单细胞分子身份与结构连接组学和衰老联系起来。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.029' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Harmonized brain ontology and 3D atlases for human, macaque, and marmoset basal ganglia.</div>
+<div class="authors"><span class="authors-label">作者</span>Song-Lin Ding; Ashwin A Bhandiwad; Burke Q Rosen; Stephanie C Seeman; Brian Long; Nelson J Johansen; Ugur Bayindir; Benjamin Facer; Yuanyuan Fu; Yoel Halimi; Yujie Hou; Dingzhi Hu; Mike Huang; Takuro Ikeda; Phil Lesnar; Xiao-Ping Liu; Zhaoke Luo; Patrick L Ray; Joshua J Royall; Matthew T Schmitz; Akiko Uematsu; Julien Vezoli; Faraz Yazdani; Trygve E Bakken; Winrich A Freiwald; Rebecca Hodge; Brian E Kalmbach; Henry Kennedy; Lauren Kruse; Tyler Mollenkopf; Lydia Ng; David Osumi-Sutherland; Carol L Thompson; Takuya Hayashi; Michael J Hawrylycz; Matthew F Glasser; David C Van Essen; Hongkui Zeng; Ed S Lein</div>
+<div class="meta">pubmed · 相关度 5 · 跨物种本体论和3D参考图谱框架可启发作物多物种单细胞/空间组学数据的标准化整合。</div>
+<div class='summary'>标题：面向人类、猕猴和狨猴基底神经节的协调统一大脑本体论与三维图谱
+
+摘要：BRAIN Initiative Cell Atlas Network（BICAN）的一个主要目标是，为人类和非人灵长类大脑创建一套基础性参考细胞图谱及相关标准。该目标的核心是建立跨物种协调统一的细胞分类体系和结构分区，并配以可映射到三维参考框架的形式本体论，从而连接神经影像与细胞及组织学分辨率。我们描述一种迭代方法，最初聚焦于基底神经节，旨在共同创建人类、猕猴和狨猴大脑的结构与细胞本体论，并将结构分区映射到基于神经影像的共同坐标框架中并加以细化。我们创建了哺乳动物大脑解剖协调本体论（HOMBA）以满足这些需求。这些参考为记录和映射BICAN中的所有实验采样提供框架，使能够分析细胞和分子变异如何随地形位置变化，并实现跨物种的细胞、分子和基于神经影像的功能变异比较。
+
+核心：  
+1、BICAN致力于为人类和非人灵长类大脑建立基础参考细胞图谱与相关标准，其核心是建立可映射到三维参考框架、连接神经影像与细胞及组织学分辨率的跨物种协调细胞分类、结构分区和形式本体论。  
+2、研究采用迭代方法，先聚焦基底神经节，共同创建人类、猕猴和狨猴大脑的结构与细胞本体论，并将结构分区映射和细化到基于神经影像的共同坐标框架。  
+3、研究创建了HOMBA，以满足上述协调本体论需求。  
+4、这些参考为记录和映射BICAN全部实验采样提供框架，支持按地形位置分析细胞和分子变异，并支持跨物种比较细胞、分子和神经影像功能变异。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.033' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Circuit-aligned specialization of human basal ganglia astrocytes.</div>
+<div class="authors"><span class="authors-label">作者</span>Yuanyuan Fu; Niklas Kempynck; Wubin Ding; Meghan A Turner; Aaron D Garcia; Matthew T Schmitz; Jennie Close; Inkar Kapen; Madeleine Hewitt; Stephanie C Seeman; Brian Long; Song-Lin Ding; Windy Ho; Joseph T Mahoney; John K Mich; Boaz P Levi; Amit Klein; Maria Margarita Behrens; Joseph Ecker; Stein Aerts; Nelson J Johansen; Rebecca D Hodge; Ed S Lein; Trygve E Bakken</div>
+<div class="meta">pubmed · 相关度 5 · 单细胞多组学结合深度学习解析细胞亚群增强子密码，可启发作物细胞类型特异调控元件挖掘。</div>
+<div class='summary'>标题：人类基底节星形胶质细胞的回路对齐特化。
+
+摘要：星形胶质细胞塑造突触和回路，但其在人类基底节内的多样性仍定义不清。通过整合单核转录组学和表观基因组学分析与空间转录组学，我们识别出三种按解剖组织排列的星形胶质细胞亚群——纹状体灰质（GM）、纹状体外灰质（GM）和白质（WM）——它们通过神经递质转运体表达和反映传入输入的突触相关程序加以区分。这些分子差异可推广至全脑，将端脑星形胶质细胞与非端脑星形胶质细胞区分开，其中LHX2跨物种标记端脑星形胶质细胞身份。在纹状体（STR）内，背侧和腹侧群体与不同微回路对应；一个腹侧群体与特化神经元亚型一起定位于伏隔核内侧背侧壳，该模式在非人灵长类中保守。一个深度学习序列模型识别出亚群特异性增强子密码，并从已发表的增强子-AAV数据集中恢复已建立的转录因子基序逻辑，为靶向病毒载体设计提供基础。这些发现定义了人类星形胶质细胞特化的交叉轴，并为基底节回路的细胞类型特异性解析提供了框架。
+
+核心：
+1、整合单核转录组学、表观基因组学与空间转录组学，识别出纹状体灰质、纹状体外灰质和白质三种解剖组织化的星形胶质细胞亚群，并以神经递质转运体表达及反映传入输入的突触相关程序区分。
+2、这些分子差异可推广至全脑，区分端脑与非端脑星形胶质细胞，且LHX2跨物种标记端脑星形胶质细胞身份。
+3、纹状体内背侧与腹侧群体对应不同微回路，其中腹侧群体与特化神经元亚型共同定位于伏隔核内侧背侧壳，该模式在非人灵长类中保守。
+4、深度学习序列模型识别亚群特异性增强子密码，并从已发表增强子-AAV数据中恢复已知转录因子基序逻辑，为靶向病毒载体设计提供基础。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.09.041' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Spatial transcriptomics reveals molecular organization of human and nonhuman primate basal ganglia.</div>
+<div class="authors"><span class="authors-label">作者</span>Madeleine N Hewitt; Meghan A Turner; Nelson Johansen; Delissa A McMillen; Shu Dan; Michael DeBerardine; Augustin Ruiz; Mike Huang; Jacob Quon; Yuanyuan Fu; Inkar Kapen; Stuard Barta; Naomi Martin; Nasmil Valera Cuevas; Paul Olsen; Josh Nagra; Jazmin Campos; Marshall M VanNess; Shea Ransford; Zoe Juneau; Sam Hastings; Lindsey Ching; Michael Kunst; Soumyadeep Basu; Thomas Höllt; Chang Li; Boudewijn Lelieveldt; Faraz Yazdani; Qiangge Zhang; Kirsten Levandowski; Guoping Feng; Burke Q Rosen; Matthew F Glasser; Takuya Hayashi; Aaron D Garcia; Omar Kana; Zoe M Maltzer; Luke Campagnola; Tim Jarsky; Lauren Kruse; Winrich Freiwald; C Dirk Keene; David C Van Essen; Jeanelle Ariza; Jack Waters; Fenna M Krienen; Trygve E Bakken; Rebecca D Hodge; Lydia Ng; Hongkui Zeng; Ed S Lein; Jennie L Close; Brian Long; Stephanie C Seeman</div>
+<div class="meta">pubmed · 相关度 5 · 跨物种空间转录组揭示表达梯度和分区，对作物组织空间比较和保守区域解析有方法参考。</div>
+<div class='summary'>标题：空间转录组学揭示人类与非人灵长类基底神经节的分子组织。
+
+摘要：基底神经节（BG）是相互连接的皮层下核团，具有复杂的地形组织，协调目标导向行为，并与神经退行性运动障碍有关。我们构建了人类、恒河猴和普通狨猴BG的细胞分辨率空间转录组图谱，在每个物种中采样超过一百万个细胞。通过将空间数据与跨物种共识的单核RNA测序（snRNA-seq）细胞类型分类体系整合，该图谱揭示了各结构内部及跨结构的分子组织原则。沿吻尾轴的广泛空间采样揭示了叠加于纹状体离散区室之上的复杂但高度刻板的多轴基因表达梯度。此外，我们识别出内侧苍白球的核心-外壳组织。这一统一的跨物种空间转录组图谱将成为表征BG的分子与功能组织及其在健康和疾病中作用的基础资源。
+
+核心：
+1、构建了人类、恒河猴和普通狨猴基底神经节的细胞分辨率空间转录组图谱，每个物种采样超过一百万个细胞。
+2、将空间数据与跨物种共识的snRNA-seq细胞类型分类体系整合，揭示了结构内部及跨结构的分子组织原则。
+3、沿吻尾轴的广泛空间采样显示，纹状体离散区室之上叠加着复杂但高度刻板的多轴基因表达梯度。
+4、识别出内侧苍白球的核心-外壳组织，并指出该图谱可作为研究BG健康与疾病的基础资源。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.023' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Toward an integrated framework for a human and mammalian brain cell atlas.</div>
+<div class="authors"><span class="authors-label">作者</span>Aaron Garcia; Akiko Uematsu; Akira Watanabe; Alan M. Watson; Alexander Monell; Alexander J. Ropelewski; Amber Nolan; Amit Klein; Andrea D. Rivera; Andreas S. Tolias; Anita E. Bandrowski; Anna Bartlett; Antarr Byrd; Anton Kovalsky; Anup Mahurkar; Arnold Kriegstein; Aseel Awdeh; Ashwin Bhandiwad; Austin Macdonald; Benjamin Dichter; Bing Ren; Bing-Xing Huo; Boudewijn Lelieveldt; Brian E. Kalmbach; Brian Herb; Brian Long; Brian R. Lee; Bruce Fischl; Brian Staats; Bryan M. Tran; Burke Q. Rosen; C. Dirk Keene; Cade Reynoldson; Caitlin Latimer; Cameron Bielstein; Camille Lamy; Carol L. Thompson; Cesar Barragan; Chakshu Gandhi; Charles Vanderberg; Chongyuan Luo; Christiaan P.J. de Kock; Christine MacDonald; Christopher Cardenas; Christopher B. Morrison; Chu-Yi Tai; Cindy T. Baez Becerra; Cindy van Velthoven; Cody Baker; Colin Kern; Craig Stark; Dan Yuan; Daniel Child; Daofeng Li; David Davis; David A. Lewis; David C. Van Essen; David Osumi-Sutherland; Delissa McMillen; Derick Aranda; Dorota Jarecka; Dustin Olley; Ed S. Lein; Edwin Monuki; Edyta Vieth; Elizabeth Head; Elizabeth Kiernan; Elysha Fiabane; Emma Osgood; Erge Edgu-Fry; Eric Boone; Erin Schoenbeck; Evan Macosko; Faraz Yazdani; Farzaneh Khajouei; Fedor Grab; Fenna Krienen; Firoza Mamdani; Forrest Collmann; Gabor Tamas; Giles Hall; Guo-Qiang Zhang; Guojie Zhong; Hao Huang; H Mark Brooks; Hannah Lui Park; Henry Kennedy; Hongkui Zeng; Hua Xu; Huibert D. Mansvelder; Iaroslavna Vasylieva; Imran Majeed; Isaac To; Jacob Nesbitt; Jacquelin Olness; Jason Alexander; Jason M. Knight; Jennie Close; Jeremy A. Miller; Jeremy Magland; Jessica Malloy; Jessica Schembri; Jessica Way; Jesus Flores; Jill R. Glausier; Jillian V. Berry; Jimena Garcia; Joel Arbuckle; John Crawford; John T. Wodder; Jonathan Lim; Jonathan Rink; Jonathan T. Ting; Joonas Autio; Joseph R. Ecker; Joseph R. Nery; Joseph Receveur; Juan Eugenio Iglesias; Julien Vezoli; Kabilar Gunalan; Kai Li; Kaitlyn Colbert; Katherine Baker; Kiku Ichihara; Kimberly A. Smith; Lakme Caceras; Lane Sawyer; Lauren Kruse; Lei Chang; Licong Cui; Ling tong; Limary Gonzalez; Lorena Valenzuela; Lydia Ng; M. Margarita Behrens; Madeleine N. Hewitt; Maria Sourdi; Mariah Kenney; Maryann E. Martone; Masahiro Ohno; Mathew G. Heffel; Mathew Schmitz; Matthew F. Glasser; Meghan A. Turner; Mehrtash Babadi; Mercedes F. Paredes; Michael DeBerardine; Michael Hawrylycz; Michael Platt; Michael VanDenburgh; Michelle Giglio; Mike Huang; Mike Schor; Morgan Wirthlin; Na Hong; Nelson J. Johansen; Nick Mei; Nikelle Mirabito; Nima Dehghani; Ning Wang; Noah Shepard; Noah Snyder-Mackler; Oier Pastor-Alonso; Olukemi Ifeonu; Owen White; Paola Arlotta; Pamela M. Baker; Partha P. Mitra; Patrick Ray; Pedro Adolfo Sequeira; Peter DiValentin; Phillip Mardoum; Pierre Misery; Prajal Bishwakarma; Preston Cartagena; Puja Trivedi; Rachel Dalley; Rashed Nagra; Quan Zhu; Rashmie Abeysinghe; Raymond Sanchez; Rebecca Hodge; Regina Vontell; Robert Carter; Robert Sidney Cox; Roland Laboulaye; Roni Choudhury; Rosa G. Castanon; Ryan McGinty; Sabina Berretta; Sabrina Stein; Sakir Humayun Gultekin; Sam Caldwell; Satrajit S. Ghosh; Scott F. Daniel; Seth Ament; Shane Vance; Shanshan Christine Lin; Shiwei Lin; Shiqiang Tao; Shoaib Mufti; Shu Dan; Sklar Moosman; Song-Lin Ding; Staci Sorensen; Sten Linnarsson; Stephanie Seeman; Stephano Marenco; Stephen Fleming; Steve McCarroll; Su Li; Susan Sunkin; Suvarna Nadendla; Sven Otto; Takayuki Ose; Takuro Ikeda; Takuya Hayashi; Tanya L. Daigle; Tek Raj Chhetri; Theresa Hodges; Thomas Blanchard; Thomas J. Grabowski; Tim Dolbeare; Tim Jarsky; Timothy E. Brown; Timothy S. Coalson; Timothy Tickle; Ting Wang; Tomasz Nowakowski; Tomoko Ishibuchi; Trygve E. Bakken; Tyler Mollenkopf; Vahram Harry Haroutunian; Victor Felix; Victor Nieto Caballero; Virginia Allhusen; W. Jim Zheng; Wei-chun Chou; Wenjin Zhang; William E. Bunney; William K. Scott; William Owens; William Scerbo; William Yong; Winrich Freiwald; Wubin Ding; Xiangmin Xu; Xiao-Ping Liu; Xiaojin Li; Xiaoyan Sun; Yan Huang; Yang Xie; Yang Xu; Yaroslav O. Halchenko; Yasmeen Hussain; Yimin Wang; Yuanyuan Fu; Yujie Hou; Zachary Madigan; Zizhen Yao; Zoë J. Hale; Zoey Zhao</div>
+<div class="meta">pubmed · 相关度 5 · 细胞图谱标准化、跨物种整合和元数据框架，对构建作物单细胞/空间图谱协作体系有参考价值。</div>
+<div class='summary'>标题：迈向人类与哺乳动物脑细胞图谱的整合框架。
+
+摘要：美国国立卫生研究院 BRAIN 计划细胞图谱网络（BICAN）正在开发一个标准化、整合的参考框架，用于对人类、猕猴、狨猴和小鼠的脑细胞类型进行分类和研究。我们呈现了一个跨物种、多模式的基底节图谱；基底节是一组皮层下核团，对运动控制、适应性行为和神经系统疾病至关重要。该图谱基于大规模单细胞转录组分类构建，并整合了表观基因组、空间基因组、多组学和发育数据集，提供了一个经过 curated、数据驱动的分类体系，具有标准化命名、广泛的表型特征描述和社区知情注释。细胞类型被映射到物种特异性解剖参考框架中，并通过结构本体在不同物种间建立联系。实现这一资源需要组织获取和处理、供体元数据协调、解剖配准、测序流程、数据基础设施、可视化、映射工具和可互操作元数据的协同标准。BICAN 基底节图谱展示了如何实施、验证和扩展流程与标准，以迈向全脑人类和哺乳动物细胞类型参考。
+
+核心：
+1、BICAN 正在开发一个标准化、整合的参考框架，用于对人类、猕猴、狨猴和小鼠的脑细胞类型进行分类和研究。
+2、研究呈现了跨物种、多模式的基底节图谱，其基于大规模单细胞转录组分类，并整合表观基因组、空间基因组、多组学和发育数据集，提供标准化命名、表型特征描述和社区知情注释的分类体系。
+3、图谱将细胞类型映射到物种特异性解剖参考框架，并通过结构本体建立跨物种联系。
+4、该资源依赖组织获取与处理、元数据、解剖配准、测序流程、数据基础设施、可视化和映射工具等协同标准，并展示了相关流程与标准可被实施、验证和扩展，以迈向全脑人类和哺乳动物细胞类型参考。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.031' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+<section class='journal' id='Science'><h2>Science</h2>
+<div class='trends'>近期趋势：研究正转向单细胞/空间多组学、AI与从头设计解析复杂系统，并强调可预测性与工程化干预。
+- 借鉴AGO2泛素化增强RNA沉默，解析作物AGO修饰，设计抗病毒与免疫平衡策略。
+- 用AI数字病理加空间多组学绘制作物根际、维管与器官边界生态位，定位育种靶区。
+- 追踪复制体—核小体互作与组蛋白继承，开发作物表观标记稳定传递和表观育种工具。
+- 借REACT/VOC氧化还原保护与金属酶从头设计，优化作物天然产物合成及抗逆酶元件。
+- 复杂性状位点难由表型方向预测，作物育种需多环境表型、因果位点与基因组选择联用。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-26</span>
+</div>
+<div class="title">Priming of AGO2 by type I interferons balances inflammation and antiviral immunity</div>
+<div class="authors"><span class="authors-label">作者</span>Yujie Ren; Xiao-Xu Zhu; Yaxin Wang; An Wang; Bowen Zhang; Jing Lou; Cheng Zhu; Dawei Jiang; Xiaobei Xiong; Xi Zhou</div>
+<div class="meta">crossref · 相关度 7 · 揭示AGO2泛素化增强siRNA/miRNA装载及抗病毒免疫，可为作物RNAi抗病毒机制与育种提供思路。</div>
+<div class='summary'>标题：I型干扰素对AGO2的启动作用平衡炎症与抗病毒免疫
+
+摘要：Argonaute-2（AGO2）介导的RNA沉默有助于植物和昆虫的抗病毒防御，也可能有助于哺乳动物免疫。然而，在哺乳动物中，AGO2是否会在感染或炎症时被修饰尚不清楚。我们发现，泛素连接酶RING-finger蛋白126（RNF126）与AGO2相互作用并使其泛素化，从而增强其小干扰RNA或microRNA的装载。利用体外细胞和小鼠组织的数据，我们提出RNF126由I型干扰素（IFN-I）信号诱导，并促进AGO2沉默促炎基因和抑制病毒复制的能力。通过脂质纳米颗粒将RNF126 mRNA递送至小鼠可抑制炎症和病毒复制。这些发现确定了基于IFN的免疫信号与AGO2介导的RNA沉默之间的交叉对话，并提示RNF126-AGO2轴有助于平衡炎症和抗病毒免疫保护。
+
+核心：
+1. RNF126与AGO2相互作用并使其泛素化，增强AGO2的小干扰RNA或microRNA装载。
+2. 材料提出RNF126受IFN-I信号诱导，并促进AGO2沉默促炎基因和抑制病毒复制。
+3. 脂质纳米颗粒递送RNF126 mRNA至小鼠可抑制炎症和病毒复制。
+4. 这些发现提示IFN信号与AGO2介导的RNA沉默存在交叉对话，RNF126-AGO2轴有助于平衡炎症与抗病毒免疫保护。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.adx9551' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-26</span>
+</div>
+<div class="title">AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer</div>
+<div class="authors"><span class="authors-label">作者</span>Hang Zhang; Fan Yang; Pu Tian; Han Wang; Ying Xu; Xiao-Hui Zhu; Xue-Pei Li; Shen Zhao; Yi-Zhou Jiang; Yi Xiao; Zhi-Ming Shao</div>
+<div class="meta">crossref · 相关度 6 · AI病理与空间多组学整合策略可迁移到作物空间表型与组织微环境解析，具方法学启发。</div>
+<div class='summary'>标题：基于AI的数字病理学界定三阴性乳腺癌的空间边界生态系统
+
+摘要：三阴性乳腺癌（TNBC）的侵袭性肿瘤边界目前仍知之甚少。我们整合数字病理学与空间多组学来界定TNBC中的边界生态系统。基于AI的数字病理学识别出五种边界生态系统，其中三种与预后相关。空间多组学分析进一步解析了这些生态系统的空间生态位、分子机制和临床相关性。免疫浸润型边界包含一个与良好预后和免疫治疗敏感性相关的三联免疫生态位。肿瘤–间质边界存在一个MIF+成纤维细胞排斥生态位，其阻断免疫浸润并抑制T细胞功能，预示预后不良。肿瘤–脂肪边界以FLT1+内皮生态位为特征，促进缺氧、血管渗漏和肿瘤播散。靶向该生态位可抑制肿瘤进展。总体而言，这些发现建立了一个空间资源，可能有助于TNBC中针对边界的治疗策略。
+
+核心：
+1、基于AI的数字病理学在TNBC中识别出五种边界生态系统，其中三种与预后相关。
+2、空间多组学解析了这些生态系统的空间生态位、分子机制和临床相关性；免疫浸润型边界的三联免疫生态位与良好预后及免疫治疗敏感性相关。
+3、肿瘤–间质边界的MIF+成纤维细胞排斥生态位阻断免疫浸润、抑制T细胞功能并预示预后不良；肿瘤–脂肪边界的FLT1+内皮生态位促进缺氧、血管渗漏和肿瘤播散，靶向该生态位可抑制肿瘤进展。
+4、这些发现建立了可能支持TNBC边界导向治疗策略的空间资源。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aei6252' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-26</span>
+</div>
+<div class="title">Mechanisms of nucleosome disruption shape epigenetic inheritance pathway choice</div>
+<div class="authors"><span class="authors-label">作者</span>Oliver Willhoft; Milos A. Cvetkovic; Fernando R. Rosas Bringas; Dolores Jurado-Santiago; Robert Ciaran Mackenzie Frater; Kimberly Quililan; Thomas Pühringer; Daniel Ramirez Montero; Zhuo Angel Chen; Juri Rappsilber; Frank Uhlmann; Anja Groth; John F. X. Diffley; Rodrigo Bermejo; Alessandro Costa</div>
+<div class="meta">crossref · 相关度 4 · 酵母染色质复制与表观遗传继承机制可为作物表观遗传记忆和稳定遗传改良提供思路。</div>
+<div class='summary'>标题：核小体破坏机制塑造表观遗传继承途径选择
+
+摘要：维持细胞身份需要在S期复制基因组和表观基因组。当DNA被复制时，从亲代核小体提取的组蛋白被转移到新生链，从而保留表观遗传标记的位置。复制体如何协调这些过程尚不清楚。我们利用纯化酵母蛋白的重构体系、动力学测量、结构生物学、质谱和基因组学，考察了核小体与复制体的相遇及组蛋白转移。亲代核小体可在复制叉前方由MCM解旋酶解开，并由FACT和Ctf4协助，或由Tof1解开。MCM对核小体DNA的解开产生FACT结合位点，有助于将组蛋白从DNA上剥离。Ctf4增强FACT刺激的组蛋白提取，保留亲代组蛋白并将其交给Tof1，进而导向滞后链再沉积。因此，经由Ctf4的提取使组蛋白定向进入滞后链转移。
+
+核心：
+1. 亲代核小体可在复制叉前方由MCM解旋酶解开，FACT和Ctf4或Tof1参与协助。
+2. MCM解开核小体DNA形成FACT结合位点，帮助组蛋白从DNA上剥离。
+3. Ctf4增强FACT刺激的组蛋白提取，保留亲代组蛋白并交给Tof1，通向滞后链再沉积。
+4. 因此，经Ctf4的提取使组蛋白定向进入滞后链转移。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aek0813' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-19</span>
+</div>
+<div class="title">Balancing redox-mediated cytotoxicity and catalysis in natural product biosynthesis</div>
+<div class="authors"><span class="authors-label">作者</span>Hannah A. Boesger; Emma Fang; Rongbin Wang; Ralph J. Harte; Arina Koroleva; Taylan Tunckanat; Areeba N. Momin; Sean J. Elliott; Mikko Metsä-Ketelä; Sean A. Newmister; David H. Sherman</div>
+<div class="meta">crossref · 相关度 7 · 解析氧化还原活性天然产物合成中的自保护与催化平衡，且相关蛋白家族跨植物保守，对作物次生代谢改良有启发。</div>
+<div class='summary'>标题：在天然产物生物合成中平衡氧化还原介导的细胞毒性与催化
+
+摘要：氧化还原介导的化学过程对许多天然产物的生物合成和细胞毒性都至关重要，但微生物如何平衡这些过程仍知之甚少。在此，我们揭示了一种保守机制，该机制协调次级代谢产物生物合成中的三个氧化还原介导过程：自我防护、防止底物降解和后期生物合成。以抗肿瘤抗生素多柔比星为模型系统，我们表明邻位氧螯合（VOC）蛋白DnrV可防止活性氧形成和底物降解，同时促进P450催化。我们将这一范式扩展到在细菌、真菌和植物中发现的保守VOC折叠蛋白家族——氧化还原相关细胞毒素结合蛋白（REACT）。REACT代表一类多功能蛋白，平衡抗生素组装、自我防护和防止代谢物破坏，为生产氧化还原活性天然产物提供了基础性认识。
+
+核心：
+1、研究揭示了一种协调次级代谢产物生物合成中自我防护、防止底物降解和后期生物合成的保守机制。
+2、以多柔比星为模型，VOC蛋白DnrV可防止活性氧形成和底物降解，同时促进P450催化。
+3、该范式扩展至细菌、真菌和植物中保守的VOC折叠蛋白家族REACT。
+4、REACT作为多功能蛋白类，平衡抗生素组装、自我防护和防止代谢物破坏，为氧化还原活性天然产物的生产提供基础性认识。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aee2641' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-19</span>
+</div>
+<div class="title">Zero-shot de novo design of a metalloenzyme</div>
+<div class="authors"><span class="authors-label">作者</span>Gina El Nesr; Simon L. Dürr; Irimpan I. Mathews; Qi Wen; Kewei Zhao; Ritimukta Sarangi; Ursula Rothlisberger; Fanny Sunden; Po-Ssu Huang</div>
+<div class="meta">crossref · 相关度 5 · 零样本多目标蛋白设计与进化算法可启发作物酶工程、合成生物学元件及蛋白功能改造。</div>
+<div class='summary'>标题：金属酶的零样本从头设计
+
+摘要：酶的从头设计是一项前沿挑战，需要考虑催化机制，并在生化和生物物理标准下进行优化。在此，我们提出 dEVA（design by EVolutionary Algorithm，基于进化算法的设计），一种基于进化生物学原理构建的多目标蛋白质设计方法。我们通过优化催化金属的配位球，将 dEVA 应用于金属酶的零样本从头设计。我们表征了一种双锌金属酶，它对磷酸单酯和磷酸二酯均表现出混杂水解活性。该设计相对于未催化反应实现了最高达 3×10^13 的速率提升（(k_cat/K_M)/k_w），与已表征的天然磷酸酶相当。通过 X 射线晶体学和吸收光谱进行的结构表征支持从头活性位点的设计。这些结果表明，从头酶可以在没有预先指定基序、天然模板或进化信息的情况下被设计出来。
+
+核心：
+1. 提出基于进化生物学原理的多目标蛋白质设计方法 dEVA。
+2. 将 dEVA 用于金属酶的零样本从头设计，通过优化催化金属的配位球实现设计。
+3. 表征的双锌金属酶对磷酸单酯和磷酸二酯均具有混杂水解活性，速率提升最高达 3×10^13，与已表征的天然磷酸酶相当。
+4. X 射线晶体学和吸收光谱支持从头活性位点的设计；结果表明无需预先指定基序、天然模板或进化信息即可设计从头酶。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aej3009' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">A trapped catalytic product acts as molecular glue for innate immune signalosome assembly</div>
+<div class="authors"><span class="authors-label">作者</span>Qi Liu; Zhongjian Bai; Tianyi Liu; Fangshuai Jia; Yi Ji; Canxi Chen; Yao Gong; Liuyuan Duan; Jiahui Zhou; Qian Guo; Ling Zhu; Huarui Kang; Haiyong Wang; Zhewen Shen; Xiaoxiang Huang; Jiayi Shen; Wenguang Shao; Junbiao Chang; Jijie Chai; Yixiao Zhang; Zhifu Han; Chenlu Zhang; Zehan Hu</div>
+<div class="meta">crossref · 相关度 8 · TIR结构域NADase与信号体组装机制可启发植物NLR抗病信号解析和抗病育种。</div>
+<div class='summary'>标题：被捕获的催化产物作为分子胶，参与先天免疫信号体组装
+
+摘要：活生物的先天免疫系统对宿主防御至关重要。这些系统的核心是Toll/白细胞介素-1受体（TIR）结构域，这是一个进化上保守的模块。从原核生物的抗噬菌体系统到植物的先天免疫系统，TIR结构域均具有催化活性。然而，动物先天免疫受体（如Toll样受体，TLRs）中的TIR结构域一直被认为作为招募适配器的支架。我们报道，TLR4的TIR结构域具有变构激活的烟酰胺腺嘌呤二核苷酸（NAD+）水解酶（NADase）活性，并以单周转方式发挥作用。其产物腺苷二磷酸核糖不被释放，而是被截留作为“分子胶”，稳定一个与含TIR结构域的适配器蛋白（TIRAP）形成的复合催化口袋，从而成核信号体组装。这种“产生并截留”机制代表了一种将酶活性与适配器功能整合以驱动下游信号传导的信号模式。
+
+核心：
+1. TLR4的TIR结构域具有变构激活的NAD+水解酶活性，并以单周转方式发挥作用。
+2. 其催化产物腺苷二磷酸核糖不被释放，而是被截留作为“分子胶”。
+3. 该产物稳定与TIRAP形成的复合催化口袋，促进信号体组装，体现“产生并截留”的信号模式。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aef3150' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">Limited genomic predictability of complex trait evolution despite genotype-phenotype stability</div>
+<div class="authors"><span class="authors-label">作者</span>J. A. Smiley-Rhodes; M. C. Bitter; S. Berardi; J. Beltz; D. A. Petrov; P. Schmidt</div>
+<div class="meta">crossref · 相关度 8 · 在果蝇中揭示复杂性状基因组预测的局限，对作物基因组选择、GWAS预测与验证策略有方法学启发。</div>
+<div class='summary'>标题：复杂性状演化的基因组可预测性有限，尽管基因型—表型关系稳定
+
+摘要：基因组数据能否用于有效预测自然种群的适应仍不清楚。在此，我们通过监测遗传多样的黑腹果蝇种群在野外中宇宙和受控实验室环境中演化期间的全基因组等位基因频率和色素变异，检验了复杂性状演化的基因组预测效力。在性状演化的两个时间点，我们构建了高统计效力、高分辨率的基因型—表型图谱，该图谱在独立种群间表现出显著稳定性。尽管我们能够利用该图谱正确推断实验室和野外环境中的色素演化方向，但对选择作出响应的具体位点在很大程度上无法仅根据性状演化方向本身来预测。我们的结果对基因组预测的前景与局限具有启示意义。
+
+核心：
+1、研究在野外中宇宙和受控实验室中，以遗传多样的黑腹果蝇种群为对象，监测全基因组等位基因频率与色素变异，检验复杂性状演化的基因组预测效力。
+2、在性状演化两个时间点构建的高统计效力、高分辨率基因型—表型图谱在独立种群间显著稳定。
+3、该图谱可正确推断实验室和野外色素演化方向，但选择响应的具体位点基本不能由性状演化方向预测。
+4、结果揭示了基因组预测的前景与局限。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aee0342' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">A cellular atlas of the preinvasive breast cancer microenvironment</div>
+<div class="authors"><span class="authors-label">作者</span>Siyuan He; Aatish Thennavan; Runmin Wei; Shanshan Bai; Jianzhuo Li; Chante Bethell; Emi Sei; Mitchell Rao; Tapsi Kumar; Chenling Tang; Ivan Marin; Jessica Montalvan; Chandandeep Nagi; Bora Lim; Savitri Krishnamurthy; Alastair Thompson; Nicholas Navin</div>
+<div class="meta">crossref · 相关度 6 · 单细胞与空间转录组构建组织细胞图谱，方法可迁移至作物组织发育、胁迫响应与微环境研究。</div>
+<div class='summary'>标题：浸润前乳腺癌微环境的细胞图谱
+
+摘要：导管原位癌（DCIS）是最常见的浸润前乳腺癌，然而我们对DCIS肿瘤微环境（TME）的认识仍然有限。我们利用从正常乳腺组织、DCIS和浸润性乳腺癌中采集的新鲜样本，构建了雌激素受体阳性DCIS中TME的综合图谱。我们通过单细胞RNA测序分析了来自159例患者的854,911个细胞，并通过空间转录组学分析了39个样本，鉴定出9种细胞类型和60种细胞状态。我们的数据显示，环绕DCIS区域的成纤维细胞、血管细胞和基底细胞发生重塑，并显示支持浸润前癌细胞生长的免疫抑制性导管。本研究描绘了DCIS TME的早期改变，包括许多在浸润进展过程中持续存在的改变。
+
+核心：
+1、研究构建了雌激素受体阳性DCIS肿瘤微环境的综合图谱，样本来自正常乳腺组织、DCIS和浸润性乳腺癌。
+2、通过单细胞RNA测序分析159例患者的854,911个细胞，并通过空间转录组学分析39个样本，鉴定出9种细胞类型和60种细胞状态。
+3、数据显示环绕DCIS区域的成纤维细胞、血管细胞和基底细胞发生重塑，并显示支持浸润前癌细胞生长的免疫抑制性导管。
+4、研究描绘了DCIS肿瘤微环境的早期改变，包括许多在浸润进展过程中持续存在的改变。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aef4622' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-11-12</span>
+</div>
+<div class="title">The genetic landscape of canine tumors: Insights from the Canine Cancer Genome Atlas (CCGA)</div>
+<div class="authors"><span class="authors-label">作者</span>Eugenio Mazzone; Laura Marconato; Antonella Fanelli; Luciano Cascione; Francesco Bertoni; Caterina Marchiò; Anna Sapino; Luca Aresu</div>
+<div class="meta">crossref · 相关度 5 · 跨物种肿瘤全外显子组整合与驱动基因比较框架，可借鉴于作物多组学数据库和变异解析。</div>
+<div class='summary'>标题：犬肿瘤的遗传图景：来自犬癌症基因组图谱（CCGA）的启示
+
+摘要：犬癌症基因组图谱（CCGA，https://caninecancergenomeatlas.org/）是一个开放、可访问的比较肿瘤学资源，整合了跨10种犬肿瘤组织学类型的全外显子组数据。它汇总了667对肿瘤-正常样本，以及经整理的单核苷酸变异、插入和缺失、结构变异和拷贝数畸变。队列深度分层区分了主要分析、探索性分析和描述性分析。选择分析识别出39个癌症驱动因子，包括复发性TP53、PIK3CA、PTEN、SETD2、MAP3K14和FAT4改变；拷贝数事件包括MYC扩增和PTEN缺失。与匹配的人类癌症进行直接比较，揭示了保守的和物种富集的致癌机制、通路及治疗背景。CCGA通过共识流程标准化比对、变异检测和注释，并提供可下载数据和交互式分析。这一可复用框架推进精准兽医肿瘤学，并加强通向人类癌症的转化桥梁，支持比较研究和转化研究。
+
+核心：
+1. CCGA整合10种犬肿瘤组织学类型的全外显子组数据，汇总667对肿瘤-正常样本及多类变异信息，并按队列深度区分主要、探索性和描述性分析。
+2. 选择分析识别39个癌症驱动因子，包括TP53、PIK3CA、PTEN、SETD2、MAP3K14和FAT4的复发性改变，以及MYC扩增和PTEN缺失等拷贝数事件。
+3. 与匹配的人类癌症比较，发现保守及物种富集的致癌机制、通路和治疗背景。
+4. CCGA通过共识流程标准化比对、变异检测和注释，提供可下载数据和交互式分析，推进精准兽医肿瘤学并支持与人类癌症的比较和转化研究。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aeg8777' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+</main></div>
+<button type='button' class='scroll-top' id='scrollTopBtn' aria-label='回到顶部'>↑ 回到顶部</button>
+<div class='footer'>本地脚本生成 · 摘要依据抓到的题录与摘要，请以原文为准</div>
+<script>
+function filterCards() {
+  const q = document.getElementById('q').value.toLowerCase();
+  document.querySelectorAll('.card.article-panel').forEach(card => {
+    card.style.display = card.innerText.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+(function initJournalNavSpy() {
+  const navLinks = [...document.querySelectorAll('nav.sidebar a.nav-journal')];
+  const sections = [...document.querySelectorAll('section.journal')];
+  if (!navLinks.length || !sections.length) return;
+  function setActive(sectionId) {
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.dataset.section === sectionId);
+    });
+  }
+  const observer = new IntersectionObserver((entries) => {
+    const visible = entries
+      .filter(entry => entry.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    if (visible.length) {
+      setActive(visible[0].target.id);
+    }
+  }, { root: null, rootMargin: '-25% 0px -60% 0px', threshold: [0, 0.08, 0.2, 0.4] });
+  sections.forEach(section => observer.observe(section));
+  setActive(sections[0].id);
+})();
+(function initScrollTop() {
+  const btn = document.getElementById('scrollTopBtn');
+  if (!btn) return;
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('show', window.scrollY > 320);
+  }, { passive: true });
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body></html>
