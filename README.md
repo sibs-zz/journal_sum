@@ -66,7 +66,7 @@ python journal_summarizer_v4.py
 | 变量 | 含义 | 默认 |
 | --- | --- | --- |
 | `LOOKBACK_DAYS` | 回溯天数 | 15 |
-| `DEEPSEEK_MODEL` | 模型 | deepseek-v4-flash |
+| `DEEPSEEK_MODEL` | 模型 | deepseek-flash |
 | `DEEPSEEK_MAX_TOKENS` | 单次输出上限 | 8192 |
 | `MAX_WORKERS` | 并行线程数（抓取 / 筛选 / 总结） | 10 |
 | `JOURNAL_OUTPUT_DIR` | 页面输出目录 | `./site` |
