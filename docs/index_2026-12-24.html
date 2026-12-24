@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang='zh-CN'><head><meta charset='UTF-8'>
+<title>期刊每日摘要 · 2026-12-24</title>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<style>body {
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;
+  background:linear-gradient(180deg,#e5f6e8 0%,#f0f7f2 240px,#eef5ef 100%);
+  color:#1b3a1f;
+}
+header {
+  background:linear-gradient(120deg,#14532d,#1f7a3a);
+  color:#fff;
+  padding:16px 24px;
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  box-shadow:0 4px 18px rgba(20,83,45,.25);
+}
+.back-home {
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  padding:8px 14px;
+  margin-top:2px;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:8px;
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:550;
+  white-space:nowrap;
+  transition:background .15s ease;
+}
+.back-home:hover { background:rgba(255,255,255,.28); color:#fff; }
+.header-main { flex:1; min-width:0; }
+header h1 { margin:0 0 6px; font-size:22px; letter-spacing:.02em; }
+header .stats { margin:0; font-size:13px; opacity:.92; line-height:1.45; }
+.hero {
+  max-width:1200px;
+  margin:16px auto 0;
+  padding:0 18px;
+}
+.hero-inner {
+  background:linear-gradient(135deg,rgba(34,197,94,.16),rgba(255,255,255,.85));
+  border:1px solid rgba(22,163,74,.2);
+  border-radius:16px;
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  box-shadow:0 2px 12px rgba(31,122,58,.08);
+}
+.hero img {
+  display:block;
+  width:auto;
+  max-width:320px;
+  height:auto;
+  max-height:140px;
+  border-radius:12px;
+  object-fit:contain;
+  object-position:center;
+  flex-shrink:0;
+  box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+.hero-text-title { font-size:17px; font-weight:650; color:#064e3b; margin-bottom:6px; }
+.hero-text-sub { font-size:13px; color:#166534; line-height:1.55; max-width:720px; }
+.container {
+  display:flex;
+  gap:18px;
+  padding:18px;
+  max-width:1200px;
+  margin:0 auto 32px;
+  align-items:flex-start;
+}
+nav.sidebar {
+  width:220px;
+  flex:none;
+  position:sticky;
+  top:16px;
+  max-height:calc(100vh - 32px);
+  overflow-y:auto;
+  background:#ecfdf3;
+  border:1px solid rgba(22,163,74,.18);
+  border-radius:14px;
+  padding:12px;
+  box-shadow:0 2px 10px rgba(31,122,58,.06);
+}
+.nav-title { font-size:13px; font-weight:650; color:#065f46; margin-bottom:8px; }
+nav.sidebar a {
+  display:block;
+  margin-bottom:4px;
+  padding:7px 10px;
+  border-radius:8px;
+  color:#065f46;
+  text-decoration:none;
+  font-size:13px;
+}
+nav.sidebar a:hover { background:rgba(22,163,74,.12); }
+nav.sidebar a.active {
+  background:#16a34a;
+  color:#ecfdf3;
+  font-weight:650;
+  box-shadow:0 2px 8px rgba(22,163,74,.25);
+}
+main { flex:1; min-width:0; }
+.search-wrap { margin-bottom:14px; }
+input#q {
+  width:100%;
+  padding:10px 14px;
+  border:1px solid #cfe3d3;
+  border-radius:999px;
+  font-size:14px;
+  background:#fff;
+  box-sizing:border-box;
+}
+input#q:focus {
+  outline:none;
+  border-color:#16a34a;
+  box-shadow:0 0 0 3px rgba(22,163,74,.15);
+}
+.journal {
+  background:#fff;
+  border-radius:14px;
+  padding:18px 20px;
+  margin-bottom:18px;
+  border:1px solid rgba(22,163,74,.1);
+  box-shadow:0 2px 12px rgba(31,122,58,.06);
+  scroll-margin-top:18px;
+}
+.journal h2 {
+  margin:0 0 10px;
+  font-size:20px;
+  color:#064e3b;
+  border-bottom:2px solid rgba(22,163,74,.15);
+  padding-bottom:8px;
+}
+.trends {
+  background:#f3fbf4;
+  border-left:4px solid #16a34a;
+  padding:10px 14px;
+  white-space:pre-wrap;
+  line-height:1.55;
+  font-size:13px;
+  color:#166534;
+  border-radius:0 10px 10px 0;
+  margin-bottom:14px;
+}
+.card.article-panel {
+  background:linear-gradient(180deg,#fcfffd,#f7fbf8);
+  border:1px solid #dcefe3;
+  border-radius:12px;
+  padding:14px 16px 16px;
+  margin-bottom:12px;
+  box-shadow:0 1px 6px rgba(31,122,58,.05);
+}
+.card-top {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:10px;
+}
+.journal-badge {
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:999px;
+  background:#14532d;
+  color:#ecfdf3;
+  font-size:12px;
+  font-weight:650;
+  letter-spacing:.02em;
+}
+.card-date { font-size:12px; color:#5d7262; }
+.title { font-weight:650; font-size:17px; line-height:1.4; color:#14291a; margin-bottom:6px; }
+.authors {
+  font-size:12px;
+  color:#4b5563;
+  line-height:1.55;
+  margin-bottom:8px;
+}
+.authors-label {
+  font-weight:650;
+  color:#065f46;
+  margin-right:4px;
+}
+.card { border-top:none; padding:0; }
+.meta {
+  color:#5d7262;
+  font-size:12px;
+  margin:8px 0 10px;
+  line-height:1.5;
+}
+.summary {
+  white-space:pre-wrap;
+  line-height:1.6;
+  font-size:14px;
+  color:#374151;
+  background:#fafdfb;
+  border-radius:10px;
+  padding:12px 14px;
+  border:1px solid #e8f3ea;
+}
+.link-row { margin-top:12px; }
+.link-row a {
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:999px;
+  background:#ecfdf3;
+  border:1px solid #a7d7b5;
+  color:#0b6b32;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:550;
+}
+.link-row a:hover { background:#d1fae5; }
+.scroll-top {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:80;
+  padding:10px 14px;
+  border:none;
+  border-radius:999px;
+  background:#16a34a;
+  color:#fff;
+  font-size:13px;
+  font-weight:650;
+  cursor:pointer;
+  box-shadow:0 4px 16px rgba(22,163,74,.35);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(8px);
+  transition:opacity .2s ease, transform .2s ease, visibility .2s;
+}
+.scroll-top.show {
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+.scroll-top:hover { background:#15803d; }
+.footer {
+  text-align:center;
+  color:#5d7262;
+  padding:8px 18px 28px;
+  font-size:13px;
+}
+@media (max-width:900px) {
+  .container { flex-direction:column; }
+  nav.sidebar { position:static; width:auto; max-height:none; }
+  .hero-inner { flex-direction:column; text-align:center; }
+  .hero img { max-width:100%; width:auto; height:auto; max-height:200px; object-fit:contain; }
+}</style></head><body>
+<header>
+<a class='back-home' href='index.html' title='返回日期目录'>← 目录首页</a>
+<div class='header-main'>
+<h1>期刊自动摘要 · 作物视角</h1>
+<p class='stats'>日期 2026-12-24 · 生成 2026-12-24 16:36 · 新抓取 75 · 缓存跳过 15 · 重复跳过 0 · 页面 14 篇</p>
+</div></header>
+<div class='hero'><div class='hero-inner'>
+<img src='soybean.jpg' alt='大豆' onerror="this.style.display='none'">
+<div>
+<div class='hero-text-title'>面向育种与作物改良的每日文献雷达</div>
+<div class='hero-text-sub'>Nature / Nature Genetics / Nature Plants / Cell / Science · 近 15 天窗口 · 大模型从作物视角筛选与中文总结</div>
+</div></div></div>
+<div class='container'>
+<nav class='sidebar'>
+<div class='nav-title'>期刊导航</div>
+<a class='nav-journal' href='#Cell' data-section='Cell'>Cell（8）</a>
+<a class='nav-journal' href='#Science' data-section='Science'>Science（6）</a>
+</nav><main>
+<div class='search-wrap'><input id='q' placeholder='搜索标题或总结…' oninput='filterCards()'></div>
+<section class='journal' id='Cell'><h2>Cell</h2>
+<div class='trends'>近期趋势：复杂性状与代谢、共生及再生过程正被多组学、单细胞互作、表观重编程和合成生物学整合解析，并强调可推广的新技术平台。
+- 复杂代谢网络模块化解析与异源重构，服务作物品质性状和天然产物合成育种。
+- 转座元件共选择塑造转录因子新功能，可用于挖掘作物驯化、抗逆和产量等位变异。
+- 图像赋能细胞互作分选转录组可迁移至作物免疫、根瘤共生和细胞类型互作图谱。
+- 染色质重塑与基因组重编程机制启示作物再生、无性繁殖和衰老调控的表观育种。
+- 大群体超罕见变异关联与基因约束分析，助力作物稀有变异发掘和复杂性状精准预测。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-23</span>
+</div>
+<div class="title">Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses.</div>
+<div class="authors"><span class="authors-label">作者</span>Karan R Kathuria; Daniel Dan Liu; Vamsee Mallajosyula; Elsa Sola; Kaitlyn R Tooker; Nathan Bracey; Evan Maestri; Lilit Kamalyan; Ahmad Salehi; Purvesh Khatri; Irving L Weissman; Mark M Davis</div>
+<div class="meta">pubmed · 相关度 4 · Synapse-seq 无需细胞工程即可解析细胞互作与转录组，可为植物单细胞/空间组学及细胞互作研究提供方法启发。</div>
+<div class='summary'>标题：Synapse-seq揭示细胞毒性CD4+ T细胞对人类抗体反应的抑制
+
+摘要：解析细胞间的分子对话是理解免疫反应如何被协调的核心。在此，我们开发了Synapse-seq，一种图像赋能的细胞相互作用分选与转录组分析方法，用于表征人脾脏类器官中的CD4+ T细胞-B细胞相互作用。我们鉴定出与滤泡辅助性T细胞和FOXP3+调节性T细胞（Tregs）相互作用的B细胞。后者高表达穿孔素以及颗粒酶A和B。在CD3+和CD4+ T细胞中特异性敲除细胞毒性基因，均能稳健地增强针对核自身抗原和病毒抗原的抗体反应。与这些发现一致，在系统性红斑狼疮（SLE）患者中，富含细胞毒性的CD4+ Treg群体在T细胞中所占比例显著高于健康对照。我们的发现支持细胞毒性是CD4+ T细胞调节B细胞和抗体反应的主要方式。更广泛地说，我们认为Synapse-seq是一种无需细胞工程即可表征细胞相互作用的可推广方法。
+
+核心：
+1. Synapse-seq可在人脾脏类器官中表征CD4+ T细胞与B细胞相互作用，鉴定出与滤泡辅助性T细胞及FOXP3+ Treg相互作用的B细胞，且后者高表达穿孔素和颗粒酶A/B。
+2. 在CD3+和CD4+ T细胞中特异性敲除细胞毒性基因，均稳健增强针对核自身抗原和病毒抗原的抗体反应。
+3. SLE患者中富含细胞毒性的CD4+ Treg占T细胞比例显著高于健康对照。
+4. 材料支持细胞毒性是CD4+ T细胞调节B细胞和抗体反应的主要方式，并提示Synapse-seq无需细胞工程即可表征细胞相互作用、具有可推广性。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.035' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-16</span>
+</div>
+<div class="title">Complete biosynthesis of paclitaxel guided by its biosynthetic network.</div>
+<div class="authors"><span class="authors-label">作者</span>Bin Jiang; Yaping Sun; Linhai Chen; Yue Wang; Yi Zhang; Xuliang Liu; Tingting Du; Ruipeng Liang; Jichun Tang; Ran Du; Yugeng Liu; Yanchun Peng; Huan Wang; Haoran Pei; Renfei Fan; Rui Lu; Yongxian Cheng; Fajun Nan; Daoxin Xie; Jianbin Yan</div>
+<div class="meta">pubmed · 相关度 9 · 在烟草中重构紫杉醇生物合成网络，直接展示植物代谢工程与异源合成，对作物品质和合成生物学研究高度有启发。</div>
+<div class='summary'>标题：在生物合成网络指导下的紫杉醇完整生物合成。
+
+摘要：紫杉醇是来自红豆杉属（Taxus）的一种复杂萜类生物碱，在医学中被广泛使用。其生物合成网络、关键代谢位点及从头生产尚未完全阐明，限制了紫杉醇生物合成的进展。在本研究中，我们绘制了紫杉醇生物合成网络，涉及32个基因、18条途径，分为四个模块。我们鉴定了其生物合成中的特定步骤和序列，并在烟草中重建了20多个酶促反应，实现了与红豆杉针叶中相当的紫杉醇产量。这项工作不仅阐明了详细的生物合成途径，还展示了在异源系统中的紫杉醇从头合成，推进了生物制造前景。
+
+核心：
+1. 绘制了紫杉醇生物合成网络，涉及32个基因、18条途径，并分为四个模块。
+2. 鉴定了紫杉醇生物合成中的特定步骤和序列。
+3. 在烟草中重建了20多个酶促反应，实现了与红豆杉针叶中相当的紫杉醇产量。
+4. 阐明了详细的生物合成途径，并展示了异源系统中的紫杉醇从头合成，推进了生物制造前景。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.031' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Genome reprogramming drives life cycle reversal and organismal rejuvenation.</div>
+<div class="authors"><span class="authors-label">作者</span>Anastasia P Grigorenko; Fedor E Gusev; Taisia V Erofeeva; Vera A Nikishina; Luo Sun; Antonella Leone; Victor S Laktiushkin; Lev I Uralsky; Tatiana V Andreeva; Igor A Andreev; Natalia A Dudko; Maria Y Plotnikova; Andrey D Manakhov; Maria S Protasova; Dmitry V Kuznetsov; Dmitry S Vasenok; Tatiana V Ustkachkintseva; Ellen Kittler; Stefano Piraino; Igor A Kosevich; Evgeny I Rogaev</div>
+<div class="meta">pubmed · 相关度 5 · 单核转录组、染色质重塑与 RAS/PI3K 调控的逆发育和再生机制，可为作物再生、组织培养和表观重编程研究提供思路。</div>
+<div class='summary'>标题：基因组重编程驱动生命周期逆转和机体年轻化。
+
+摘要：灯塔水母 Turritopsis dohrnii 能够打破线性的动物生命路径，并通过逆向发育（RD）实现年轻化。我们建立了 T. dohrnii 的实验室模型，并探究了 RD 期间的细胞类型组成、基因组结构、染色质状态、基因活性和信号通路。单核转录组学揭示，在 RD 期间，体细胞通过一个我们称为逆向机体跨形态转化（ROT）的过程发生转分化。基因组、表观基因组和转录组分析揭示了参与该过程的特异性转录因子和基因，涉及扩张的 GTPase/RAS、Wnt11 以及 T. dohrnii 特异性基因家族。我们发现染色质重塑驱动基因组重编程，并且组蛋白去乙酰化酶修饰剂诱导 ROT。利用化学遗传学，我们发现 ROT 直接由 RAS 通路抑制触发，尤其是 PI3K/AKT 轴，这将其与保守的信号转导机制联系起来。多基因协调重编程是 T. dohrnii RD 和年轻化的基础，这可能为衰老逆转提供线索。
+
+核心：
+1. 在 T. dohrnii 的 RD 期间，体细胞通过 ROT 过程发生转分化。
+2. 基因组、表观基因组和转录组分析揭示了参与该过程的特异性转录因子和基因，涉及扩张的 GTPase/RAS、Wnt11 和 T. dohrnii 特异性基因家族；染色质重塑驱动基因组重编程，组蛋白去乙酰化酶修饰剂诱导 ROT。
+3. ROT 直接由 RAS 通路抑制触发，尤其是 PI3K/AKT 轴；多基因协调重编程是 T. dohrnii RD 和年轻化的基础，可能为衰老逆转提供线索。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.048' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Learning patient similarity from tumor genomics for precision oncology.</div>
+<div class="authors"><span class="authors-label">作者</span>Maha Shady; Brendan Reardon; Sharon Jiang; Erica Pimenta; Tess O&#x27;Meara; Jihye Park; Kenneth L Kehl; Haitham A Elmarakeby; Shamil R Sunyaev; Eliezer M Van Allen</div>
+<div class="meta">pubmed · 相关度 4 · 基于基因组图谱的深度学习患者相似性框架，可启发作物多组学整合、基因组预测和跨环境表型建模。</div>
+<div class='summary'>标题：基于肿瘤基因组学学习患者相似性以实现精准肿瘤学
+
+摘要：精准肿瘤学对于没有可操作生物标志物或对生物标志物导向治疗产生耐药的患者具有挑战性。利用来自乳腺癌和泛癌队列的真实世界临床基因组数据，我们开发了一个深度学习框架，基于嵌入的肿瘤基因组谱测量患者相似性，并将患者亚组与共同的治疗结局相关联。该框架恢复了具有临床意义的患者聚类，反映了预期和先前未知的治疗关联，以及患者特异性邻域，可为多种临床情境下的治疗轨迹提供信息，包括没有可操作基因组生物标志物的患者和原发灶不明癌症患者。这种基于患者相似性的建模框架将复杂的临床基因组数据提炼为情境特异性信息，可能增强临床医生的判断，并为主动学习、以患者为中心的精准肿瘤学平台提供基础。
+
+核心：
+1. 利用乳腺癌和泛癌队列的真实世界临床基因组数据，开发深度学习框架，基于嵌入的肿瘤基因组谱测量患者相似性，并将患者亚组与共同治疗结局关联。
+2. 该框架识别出具有临床意义的患者聚类，反映预期和先前未知的治疗关联。
+3. 该框架生成患者特异性邻域，可为多种临床情境下的治疗轨迹提供信息，包括无可用基因组生物标志物的患者和原发灶不明癌症患者。
+4. 该框架将复杂临床基因组数据提炼为情境特异性信息，可能辅助临床医生判断，并为主动学习、以患者为中心的精准肿瘤学平台提供基础。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.017' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.</div>
+<div class="authors"><span class="authors-label">作者</span>Sophia Gunn; Pedro Lazcano; Kelly Jakubiak; Giorgia Merolli; Fion Shiau; Dong Wang; Carina M Pizzano; Priya Maddhesiya; Minji Kim; Anne Bruun Rovsing; Tarjinder Singh</div>
+<div class="meta">pubmed · 相关度 4 · 该研究使用跨库超稀有编码变异负荷关联与基因约束分析，可为作物中的稀有变异关联分析和表型效应解析提供统计遗传学思路。</div>
+<div class='summary'>标题：超罕见编码变异提示41个基因与受教育程度相关，并拓宽了对精神疾病风险和基因约束的认识。
+
+摘要：受教育程度（EA）是一种定量、可遗传的性状，反映认知和行为差异，并与神经精神疾病（NPD）和神经发育障碍（NDDs）相关。我们对来自多个生物样本库的722,803名个体的测序数据进行了多祖先荟萃分析，以识别超罕见蛋白编码变异（URVs）显著影响EA的基因。我们鉴定出41个达到Bonferroni显著性的基因和144个假发现率（FDR）&lt;5%的基因，其中大多数此前未与EA或认知相关联。41个Bonferroni显著基因中有19个与已知的NPD/NDD风险基因重叠，而这些基因中的URVs总体上会降低EA，即使在未诊断出任何疾病的个体中也是如此。EA相关基因受到中等程度的进化约束——显著比严重NDD基因更耐受，但仍受到纯化选择的作用。总之，与EA相关的URVs界定了一类受约束的基因，这些基因在人群中影响认知和精神疾病易感性，不同于对严重NDDs进行新生研究所发现的基因。
+
+核心：
+1、对722,803名个体的多祖先测序数据进行荟萃分析，鉴定出41个达到Bonferroni显著性和144个FDR&lt;5%的EA相关基因，其中大多数此前未与EA或认知相关联。
+2、41个Bonferroni显著基因中有19个与已知NPD/NDD风险基因重叠；这些基因中的URVs总体上降低EA，即使在未诊断出任何疾病的个体中也是如此。
+3、EA相关基因受到中等程度的进化约束，显著比严重NDD基因更耐受，但仍受到纯化选择的作用。
+4、与EA相关的URVs界定了一类受约束的基因，这些基因在人群中影响认知和精神疾病易感性，不同于对严重NDDs进行新生研究所发现的基因。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.022' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Long-range actin-driven endosymbiont mobility in an animal-algal symbiosis.</div>
+<div class="authors"><span class="authors-label">作者</span>Grace Zhong; Gaëlle Toullec; Pierre-Henri Jouneau; Johan Decelle; Manu Prakash</div>
+<div class="meta">pubmed · 相关度 4 · 该研究解析共生体的宿主细胞骨架驱动运输与时空调控，对作物微生物组以及菌根和根瘤共生的胞内运输研究有启发。</div>
+<div class='summary'>标题：动物-藻类共生中由肌动蛋白驱动的内共生体长距离移动
+
+摘要：在动物-微生物共生中，已建立的共生体通常被认为局限于特定生态位，并失去鞭毛等运动附属结构。这种丧失是否意味着其在宿主体内不能移动，目前仍知之甚少。我们报道了在甲藻-无肠目涡虫共生中由宿主驱动的共生体长距离移动。通过长期追踪、荧光和电子显微镜，我们发现数百个甲藻共生体（Amphidinium sp.，大小10–20 μm）在受限分布于宿主超薄（约200 nm）实质细胞网络内的同时，以约1 μm/s的速度横穿无肠目涡虫宿主（Waminoa sp.）的身体。我们证明这种移动由宿主肌动蛋白机制驱动，且尽管受到限制，共生体的移动速度快于类似的基于肌动蛋白的运输系统。我们进一步证明，在昼夜节律和再生过程中，共生体分布受到时空调控。通过表征一种主动的、由宿主细胞骨架驱动的共生体运输机制，我们的工作拓展了对全生物体维持动态稳态的调控策略的理解。
+
+核心：
+1. 在甲藻Amphidinium sp.与无肠目涡虫Waminoa sp.的共生中，数百个10–20 μm的共生体被限制在约200 nm的超薄宿主实质细胞网络内，仍以约1 μm/s横穿宿主身体。
+2. 这种长距离移动由宿主肌动蛋白机制驱动；尽管受到限制，其速度快于类似的基于肌动蛋白的运输系统。
+3. 共生体分布在昼夜节律和再生过程中受到时空调控。
+4. 该研究表征了主动的、宿主细胞骨架驱动的共生体运输机制，拓展了对全生物体维持动态稳态调控策略的理解。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.10.003' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-09</span>
+</div>
+<div class="title">Transposable element co-option drives transcription factor neofunctionalization.</div>
+<div class="authors"><span class="authors-label">作者</span>Olga Rosspopoff; Danica Milovanović; Antoni Gralak; Filipe Martins; Sandra Offner; Charlène Raclot; Kelvin Lau; Yoan Duhoo; Julien Duc; Evarist Planet; Claire Damery; Martina Begnis; Florence Pojer; Bart Deplancke; Didier Trono</div>
+<div class="meta">pubmed · 相关度 7 · 该研究揭示转座子片段被征用并驱动转录因子新功能化，为作物中转座子驯化与转录因子演化解析提供了可借鉴机制。</div>
+<div class='summary'>标题：转座元件共选择驱动转录因子新功能化。
+
+摘要：基因复制和结构域获得是驱动蛋白质多样化的关键机制。然而，这些过程对转录因子（TF）功能和演化的影响仍鲜有表征。在此，我们表明，在一部分KRAB锌指蛋白（KZFP）中发现的功能未知结构域3669（DUF3669）起源于对LINE 1（L1）转座元件（TE）一个片段的共选择。与其L1编码的祖先相似，DUF3669促进KZFP三聚化、灶点形成和RNA相关特征。值得注意的是，该TE来源结构域影响这些TF在人胚胎干细胞中的基因组招募和谱系特化活性。我们的发现建立了TE共选择与TF新功能化之间的直接联系，说明可移动遗传元件如何扩展TF的功能库。
+
+核心：
+1. 部分KZFP中的DUF3669结构域起源于对L1转座元件片段的共选择。
+2. 与L1编码祖先相似，DUF3669促进KZFP三聚化、灶点形成及RNA相关特征。
+3. 该TE来源结构域影响这些转录因子在人胚胎干细胞中的基因组招募和谱系特化活性。
+4. 该研究建立了TE共选择与TF新功能化的直接联系，说明可移动遗传元件可扩展TF的功能库。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.011' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Cell</span>
+<span class="card-date">2026-12-09</span>
+</div>
+<div class="title">Cryo-EM structures of brain-derived metabotropic glutamate receptors.</div>
+<div class="authors"><span class="authors-label">作者</span>Nicholas J Wright; Yi-Ting Chiu; Kensuke Sakamoto; D Dewran Kocak; Pierre Llorach; Blake A Fordyce; Kunjie Hua; Karen Lu Huang; Grégory Scherrer; Scott P Lyons; Steven C Bremmer; Lee M Graves; Jessica J Walsh; Bryan L Roth</div>
+<div class="meta">pubmed · 相关度 4 · 该研究利用内源蛋白标签、快速免疫纯化与冷冻电镜解析天然复合物，这一思路可迁移到作物内源蛋白复合体的结构与互作研究。</div>
+<div class='summary'>标题：脑源性代谢型谷氨酸受体的冷冻电镜结构
+
+摘要：谷氨酸是脑内主要的兴奋性神经递质，通过离子型谷氨酸受体（如NMDA和AMPA）和代谢型谷氨酸受体（mGluRs）介导其作用。II组和III组mGluRs在突触前抑制谷氨酸释放，对突触可塑性、调节神经元兴奋性、学习和记忆具有重要作用。目前我们对mGluRs结构组织和动力学的理解主要依赖于体外使用重组和高度工程化系统的研究。在此，我们结合CRISPR介导的蛋白标签、蛋白质组学和快速免疫亲和纯化，从小鼠脑中分离内源性含mGluR2的组装体，并通过冷冻电镜（cryo-EM）对其进行可视化。对颗粒集的分析揭示了涵盖活性和非活性状态、同源和异源二聚体以及G蛋白偶联和未偶联种类的受体组装体。内源性三元复合物与先前使用重组系统的研究存在显著差异。我们的工作阐明了脑中异质性mGluR2复合物的内源性构象、蛋白质组和组成图景。
+
+核心：
+1. 研究结合CRISPR介导的蛋白标签、蛋白质组学和快速免疫亲和纯化，从小鼠脑中分离内源性含mGluR2的组装体，并用冷冻电镜进行可视化。
+2. 颗粒集分析显示，这些受体组装体涵盖活性和非活性状态、同源和异源二聚体，以及G蛋白偶联和未偶联种类。
+3. 内源性三元复合物与先前使用重组系统的研究存在显著差异。
+4. 该工作揭示了脑中异质性mGluR2复合物的内源性构象、蛋白质组和组成图景。</div>
+<div class='link-row'><a href='https://doi.org/10.1016/j.cell.2026.11.012' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+<section class='journal' id='Science'><h2>Science</h2>
+<div class='trends'>近期趋势：植物碳氮与二氧化碳信号感知—生长偶联机制密集突破，结构生物学、单细胞/翻译组学与可编程蛋白工具正加速作物精准设计。
+- 利用NLP7-CPK-TOR及5′UTR N基序，筛选氮响应等位变异，提升氮肥利用效率和生物量。
+- 解析TPS-II-T6P-SnRK1模块，编辑碳传感组分，优化源库分配、根生长与产量。
+- 基于HT1-MPK4碳酸氢盐感知结构，改造气孔二氧化碳响应，提高水分利用效率和光合。
+- 将III-E CRISPR蛋白酶—成孔通路开发为RNA可编程细胞消融与抗病工具，拓展作物合成生物学。
+- 整合冷冻电镜、交联质谱、单细胞和翻译组学，挖掘作物信号复合物及翻译调控元件。</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-12-17</span>
+</div>
+<div class="title">RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense</div>
+<div class="authors"><span class="authors-label">作者</span>Jiancheng An; Jiayan Zhang; Kotaro Chihara; Yukari Isayama; Satoshi Hiraoka; Maki Sugaya; Tomomi Sumida; Kotaro Kiga; Kazuki Kato</div>
+<div class="meta">crossref · 相关度 5 · 将 RNA 引导的 CRISPR 蛋白酶—成孔通路工程化为可编程细胞杀伤系统，为作物条件性细胞消融、抗病与生物技术工具提供新思路。</div>
+<div class='summary'>标题：RNA引导的III-E型CRISPR-Cas蛋白酶激活一种成孔型抗噬菌体防御
+
+摘要：III-E型CRISPR-Cas系统将靶RNA识别与Csx29介导的蛋白水解偶联，但这一活性如何触发抗噬菌体防御仍不清楚。在本研究中，我们鉴定出一条此前未被表征的III-E型通路：来自脱硫杆菌科（Desulfobacteraceae）细菌的Cas7-11:Csx29复合物以靶RNA依赖的方式切割CRISPR相关溶血素样蛋白CahL。冷冻电镜结构和生化重构表明，切割后的CahL寡聚化形成一种称为Craspore的大型膜透化孔道。在异源重构的细菌中，Craspore的形成诱导宿主细胞死亡并减少噬菌体增殖。我们进一步将该RNA引导的蛋白酶–孔道通路工程化为一种可编程的细胞杀伤系统，可被重新导向至指定的转录本。这些发现定义了一条将RNA引导的蛋白水解转化为成孔型流产感染的III-E型防御通路，凸显了III-E型CRISPR蛋白酶的功能多样性。
+
+核心：
+1. 鉴定出脱硫杆菌科细菌的Cas7-11:Csx29复合物以靶RNA依赖方式切割CahL的III-E型通路。
+2. 切割后的CahL寡聚形成大型膜透化孔道Craspore；在异源重构细菌中，该孔道诱导宿主细胞死亡并减少噬菌体增殖。
+3. 该RNA引导的蛋白酶–孔道通路可工程化为可重定向至指定转录本的可编程细胞杀伤系统。
+4. 由此定义了一种将RNA引导蛋白水解转化为成孔型流产感染的III-E型防御通路，显示III-E型CRISPR蛋白酶的功能多样性。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aej0732' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-12-17</span>
+</div>
+<div class="title">Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis</div>
+<div class="authors"><span class="authors-label">作者</span>Yi Xiao; Diana D. Shi; Lei Guo; Ethan Neumann; Ester Calvo Fernández; Montana Spiteri; Michael M. Levitt; Pranita Kaphle; Tracey Shipman; Vinesh T. Puliyappadamba; Zhenkang Chen; Haocheng Li; Bingbing Li; Shuangcheng Alivia Wu; Feng Cai; Shreya Jambardi; Ryan J. Chaffee; Jiale Huang; Denise M. O. Ramirez; Lauren G. Zacharias; Mathew D. Lin; Alexander C.-Y. Tsai; Tao Chen; Milan R. Savani; Hua Sun; Janaka Wansapura; Thomas P. Mathews; Prashant Mishra; Yoon Jung Kim; Prithvi Raj; Timothy E. Richardson; Jian Xu; Stephen C. Mack; Gilbert J. Rahme; Bradley E. Bernstein; Ralph J. DeBerardinis; Katharine J. Drummond; James R. Whittle; Sarah A. Best; Saskia Freytag; Itay Tirosh; Mario L. Suvà; Lin Xu; Kalil G. Abdullah; Samuel K. McBrayer</div>
+<div class="meta">crossref · 相关度 4 · 利用时间分辨单细胞基因组学解析IDH突变诱导的谱系重编程和表观沉默，其方法与细胞命运调控思路可启发作物发育和单细胞组学研究。</div>
+<div class='summary'>标题：突变型IDH沉默GSX2以重编程神经祖细胞命运并促进胶质瘤发生
+
+摘要：异柠檬酸脱氢酶（IDH）突变在胶质瘤早期出现，并与一种明确的神经发育性癌细胞层级相关。然而，突变型IDH如何促成这一层级以及这种相互作用是否促进胶质瘤发生仍不清楚。我们通过时间分辨的单细胞基因组学，捕捉了工程化小鼠中Idh突变型胶质瘤起始的动态过程。突变型Idh激活并诱导神经祖细胞（NPCs）的谱系转换，以牺牲中间神经元为代价扩增易转化的少突胶质前体细胞。谱系转换由Gsx2（神经发生所需的同源盒基因）的启动子高甲基化和沉默介导。消融Gsx2可重现突变型Idh引起的NPC命运重编程，而恢复Gsx2则抑制突变型Idh驱动的胶质瘤发生。因此，IDH癌基因使神经细胞发育轨迹发生转向，从而促进胶质瘤起始并建立独特的肿瘤细胞状态谱。
+
+核心：
+1. 突变型Idh激活神经祖细胞并诱导其谱系转换，使易转化的少突胶质前体细胞扩增、中间神经元减少。
+2. 该谱系转换由Gsx2启动子高甲基化及沉默介导。
+3. 消融Gsx2可重现突变型Idh引起的NPC命运重编程，恢复Gsx2则抑制突变型Idh驱动的胶质瘤发生。
+4. 因此，IDH癌基因通过使神经细胞发育轨迹发生转向来促进胶质瘤起始，并建立独特的肿瘤细胞状态谱。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aeb4238' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Cytoplasmic NLP7 nitrate sensor activates Ca 2+ -CPK-TOR circuitry to remodel shoot growth</div>
+<div class="authors"><span class="authors-label">作者</span>Yongqi Yu; Ziwei Lin; Aping Guo; Zhuoran Lin; Di Liu; Ruiyuan Zhang; Jinwoo Shin; Lin Shi; Yue Wu; Matthew McCormack; Lei Li; Jen Sheen; Kun-hsiang Liu</div>
+<div class="meta">crossref · 相关度 10 · 阐明NLP7-CPK-TOR硝酸盐信号通路调控地上部生长，对作物氮素利用效率、光合与产量遗传改良高度相关。</div>
+<div class='summary'>标题：细胞质NLP7硝酸盐传感器激活Ca²⁺-CPK-TOR回路以重塑地上部生长
+
+摘要：硝酸盐促进植物地上部生长，这对光合作用、生物量、繁殖以及整合碳-氮生长网络至关重要，但其分子机制尚不清楚。基于NIN样蛋白7（NLP7）的生物传感器实时单细胞成像揭示了快速的根到地上部硝酸盐动员。细胞质NLP7触发的Ca²⁺信号驱动III组钙传感器蛋白激酶（CPK）介导的地上部扩展。CPK10磷酸化TOR调控相关蛋白1（RAPTOR1），并启动地上部特异性的雷帕霉素靶蛋白（TOR）依赖的转录组和翻译组重编程，这不同于核内初级硝酸盐响应。Ca²⁺-CPK-TOR信号增强翻译、核糖体和叶绿体生物发生以及增殖和扩展，同时抑制免疫和细胞死亡程序。我们在424个转录本的5′前导序列中鉴定出N基序，这些基序通过硝酸盐-TOR信号增强翻译，其中包括协调叶绿体蛋白转运和核-质体转录的先导转录因子。我们的发现将NLP7-CPK-TOR回路定义为硝酸盐加速地上部生长和功能中缺失的一环，这些对作物生产力和生态系统可持续性至关重要。
+
+核心：
+1. 实时单细胞成像显示硝酸盐可快速从根动员至地上部，细胞质NLP7触发Ca²⁺信号。
+2. Ca²⁺信号经III组CPK（包括CPK10）磷酸化RAPTOR1，激活地上部特异性TOR依赖的转录组和翻译组重编程，且不同于核内初级硝酸盐响应。
+3. 该信号增强翻译、核糖体和叶绿体生物发生及增殖与扩展，同时抑制免疫和细胞死亡程序。
+4. 在424个转录本的5′前导序列中鉴定出可通过硝酸盐-TOR信号增强翻译的N基序；NLP7-CPK-TOR回路被界定为硝酸盐加速地上部生长和功能中缺失的一环。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aed2894' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth</div>
+<div class="authors"><span class="authors-label">作者</span>Diana Reis-Barata; Thomas Smorscek; Jelle Van Leene; Tong Zheng; Ana Confraria; Leonor Margalha; Bruno Peixoto; Filipa L. Lopes; Borja Belda-Palazón; Bartimäus Jurke; Stéphanie Arrivault; Toon Mertens; Dominique Eeckhout; Geert Persiau; Eveline Van De Slijke; Jelle Vekeman; Toon Verstraelen; Vinay Shukla; Regina Feil; Francesco Licausi; Farnusch Kaschani; Markus Kaiser; Camila Caldana; Roman Pleskot; Filip Rolland; Jani R. Bolla; Mark Stitt; Geert De Jaeger; John E. Lunn; Elena Baena-González</div>
+<div class="meta">science.org · 相关度 9 · 揭示 T6P 感受蛋白 TPS-II 连接蔗糖可用性与 SnRK1 抑制的机制，对作物产量、糖分配和源库调控育种有直接启发。</div>
+<div class='summary'>标题：海藻糖-6-磷酸感应蛋白将蔗糖可利用性与植物生长偶联
+
+摘要：在植物中，海藻糖-6-磷酸（T6P）信号传递蔗糖的可利用性，并通过尚不清楚的机制抑制蔗糖非发酵1（SNF1）相关蛋白激酶1（SnRK1）来促进生长。在此，我们鉴定出催化失活的II类T6P合酶（TPS-II）作为介导SnRK1抑制的T6P传感器。在拟南芥中，TPS5/6/7缺失严重损害生长，尤其是在根中，其代谢特征表明T6P不敏感和蔗糖利用缺陷。SnRK1敲低在很大程度上挽救了生长，表明SnRK1调控异常与突变体表型有关。T6P结合TPS-II蛋白，促进它们与SnRK1的相互作用并抑制激酶活性。交联质谱和结构建模揭示了这种抑制背后的构象变化。总之，我们的结果确立了TPS-II蛋白作为T6P传感器，将蔗糖可利用性与SnRK1抑制偶联，从而促进合成代谢和生长。
+
+核心：
+1. 鉴定出催化失活的II类T6P合酶（TPS-II）是介导SnRK1抑制的T6P传感器。
+2. 拟南芥TPS5/6/7缺失严重损害生长，尤其在根中，并呈现T6P不敏感和蔗糖利用缺陷的代谢特征；SnRK1敲低在很大程度上挽救了生长，提示SnRK1调控异常参与突变体表型。
+3. T6P结合TPS-II蛋白，促进其与SnRK1相互作用并抑制激酶活性；交联质谱和结构建模揭示了该抑制相关的构象变化。
+4. TPS-II蛋白作为T6P传感器，将蔗糖可利用性与SnRK1抑制偶联，从而促进合成代谢和生长。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aei9115' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Structural basis of CO 2 /HCO 3 − perception by plant protein kinase heterodimer</div>
+<div class="authors"><span class="authors-label">作者</span>Toshiaki Hosaka; Tatsuya Ohyama; Mritunjay Kasera; Kota Takeuchi; Yoshiko Ishizuka-Katsura; Xinying Shi; Kaori Ito; Koki Nakano; Chiduru Watanabe; Mutsuko Kukimoto-Niino; Julian I. Schroeder; Geoffrey Chang; Teruki Honma; Mikako Shirouzu; Yohei Takahashi</div>
+<div class="meta">crossref · 相关度 9 · 解析植物CO2/HCO3−感知与气孔关闭的结构基础，对作物水分利用效率、气孔调控和抗逆育种有直接启发。</div>
+<div class='summary'>标题：植物蛋白激酶异源二聚体感知CO₂/HCO₃⁻的结构基础
+
+摘要：气孔运动平衡植物的光合作用与水分流失。CO₂升高会诱导拟南芥MAP激酶与Raf样激酶HT1结合，提示其在气孔CO₂感知中发挥作用。本文报道了在升高的CO₂/HCO₃⁻条件下MPK4-HT1复合物的冷冻电镜结构。该复合物具有独特的面-背式激酶二聚体架构，其中HT1催化结构域向外突出，提示CO₂依赖性的HT1激酶构象抑制。一个HT1酪氨酸和MPK4激活环残基围绕着一个与碳酸氢盐相符的界面密度。计算分析支持优先结合碳酸氢盐，并稳定静电网络。在推定的碳酸氢盐结合界面处进行突变，会损害CO₂诱导的激酶二聚化和气孔关闭。这些发现确定了HT1和MPK4共同感知CO₂/HCO₃⁻的结构基础，并提示了CO₂升高调节蛋白激酶活性的一种机制。
+
+核心：
+1. 在升高的CO₂/HCO₃⁻条件下解析了MPK4-HT1复合物冷冻电镜结构，其独特的面-背式激酶二聚体架构及HT1催化结构域向外突出，提示CO₂依赖性的HT1激酶构象抑制。
+2. HT1酪氨酸和MPK4激活环残基围绕与碳酸氢盐相符的界面密度；计算分析支持优先结合碳酸氢盐并稳定静电网络。
+3. 推定的碳酸氢盐结合界面突变损害了CO₂诱导的激酶二聚化和气孔关闭。
+4. 这些发现确定了HT1与MPK4共同感知CO₂/HCO₃⁻的结构基础，并提示CO₂升高调节蛋白激酶活性的机制。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aei5238' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+<div class="card article-panel">
+<div class="card-top">
+<span class="journal-badge">Science</span>
+<span class="card-date">2026-12-10</span>
+</div>
+<div class="title">Androgen deprivation induces prostate epithelial ferroptosis</div>
+<div class="authors"><span class="authors-label">作者</span>Weiping Li; Jing-Bo Zhou; Zejian Wang; Fereshteh Zandkarimi; Sviatlana N. Samovich; Tal Hirschhorn; Teresa A. Milner; Shouhong Xuan; John R. Christin; Caroline J. Laplaca; Andrew S. Greenberg; John P. Chute; Hanina Hibshoosh; Hülya Bayir; Valerian E. Kagan; Brent R. Stockwell; Michael M. Shen</div>
+<div class="meta">science.org · 相关度 5 · 揭示雄激素受体–NKX3.1–PTN轴通过MUFA磷脂合成和GPX4抑制铁死亡，铁死亡与脂质过氧化机制可迁移到作物抗逆和细胞死亡研究。</div>
+<div class='summary'>标题：雄激素剥夺诱导前列腺上皮细胞铁死亡
+
+摘要：性激素维持组织完整性——以及其破坏促进癌症——的机制是核心生物学问题。在男性中，雄激素对前列腺发育、稳态和癌症至关重要。在本研究中，我们表明，雄激素剥夺通过铁死亡诱导正常前列腺和前列腺肿瘤中的管腔上皮细胞死亡。利用基因工程小鼠和人类器官型培养，我们证明，雄激素受体（AR）信号通过转录因子NK3同源盒1（NKX3.1）下游的内在管腔上皮通路和由分泌因子多效生长因子介导的外在基质信号维持前列腺稳态。这些AR依赖通路协同调控单不饱和脂肪酸磷脂生物合成和谷胱甘肽过氧化物酶4（GPX4）表达，以抑制铁死亡。我们的发现揭示了调控组织稳态的上皮和基质性激素调控程序，并提示药理学和/或饮食调节铁死亡可作为前列腺癌的治疗策略。
+
+核心：
+1. 雄激素剥夺通过铁死亡诱导正常前列腺和前列腺肿瘤中的管腔上皮细胞死亡。
+2. AR信号通过NKX3.1下游的内在管腔上皮通路和多效生长因子介导的外在基质信号维持前列腺稳态。
+3. 这些AR依赖通路协同调控单不饱和脂肪酸磷脂生物合成和GPX4表达，以抑制铁死亡。
+4. 研究提示，药理学和/或饮食调节铁死亡可作为前列腺癌的治疗策略。</div>
+<div class='link-row'><a href='https://www.science.org/doi/10.1126/science.aei8587' target='_blank' rel='noopener'>阅读原文</a></div>
+</div>
+</section>
+</main></div>
+<button type='button' class='scroll-top' id='scrollTopBtn' aria-label='回到顶部'>↑ 回到顶部</button>
+<div class='footer'>本地脚本生成 · 摘要依据抓到的题录与摘要，请以原文为准</div>
+<script>
+function filterCards() {
+  const q = document.getElementById('q').value.toLowerCase();
+  document.querySelectorAll('.card.article-panel').forEach(card => {
+    card.style.display = card.innerText.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+(function initJournalNavSpy() {
+  const navLinks = [...document.querySelectorAll('nav.sidebar a.nav-journal')];
+  const sections = [...document.querySelectorAll('section.journal')];
+  if (!navLinks.length || !sections.length) return;
+  function setActive(sectionId) {
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.dataset.section === sectionId);
+    });
+  }
+  const observer = new IntersectionObserver((entries) => {
+    const visible = entries
+      .filter(entry => entry.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    if (visible.length) {
+      setActive(visible[0].target.id);
+    }
+  }, { root: null, rootMargin: '-25% 0px -60% 0px', threshold: [0, 0.08, 0.2, 0.4] });
+  sections.forEach(section => observer.observe(section));
+  setActive(sections[0].id);
+})();
+(function initScrollTop() {
+  const btn = document.getElementById('scrollTopBtn');
+  if (!btn) return;
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('show', window.scrollY > 320);
+  }, { passive: true });
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body></html>
